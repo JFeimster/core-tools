@@ -1,125 +1,40 @@
 # Connector-Driven Deployment Verification
 
-Use this file to verify deploy readiness through GitHub and Vercel connectors wherever possible.
+Reviewed 2026-12-27. This procedure describes evidence to obtain when a release is authorized or current runtime verification is necessary. It is not a claim that a deployment has passed.
 
-## Canonical URL
+## Source and configured URL
 
-Use the hardcoded canonical live URL:
+Canonical app base in Core Tools source: `https://core-tools.vercel.app`. Preserve existing static export and hardcoded base unless a separate change is authorized. `next.config.js` sets `output: "export"` and unoptimized images. `package.json` defines `prebuild` (copies catalog to public/tools.json), `build` (next build), `validate:data`, `validate:registries` and other commands. `prebuild` runs through the npm lifecycle when `npm run build` is invoked; calling `next build` directly does not invoke npm's lifecycle.
 
-```txt
-https://core-tools.vercel.app
-```
+## Verification order
 
-Do not introduce environment-variable canonical URL handling.
-
-Required code targets:
-
-```ts
-metadataBase: new URL("https://core-tools.vercel.app")
-```
-
-```ts
-const base = "https://core-tools.vercel.app";
-```
-
-## Verification Sources
-
-| Connector | Purpose |
+| Evidence | Check |
 |---|---|
-| GitHub | Verify repo files, scripts, static export config, and data files |
-| Vercel | Verify latest deployment, build logs, and live route responses |
+| GitHub | Correct repo, current intended SHA/branch, scoped source changes and existing required checks |
+| Existing CI | `.github/workflows/validate-build.yml` runs on main pushes, PRs targeting main and workflow dispatch; Node 20, npm install, validate:data, build |
+| Registry validation | Separate `npm run validate:registries` when affected; not currently included in this workflow |
+| Vercel | Actual project, deployment commit, READY state and alias; inspect build logs only when needed |
+| Runtime | Target affected route, content and functional behavior; compare exact deployment evidence |
 
-If a check cannot be performed through an available connector, mark it as **not connector-verifiable** and add automation later.
+Do not introduce another CI workflow merely to obtain documentation evidence. Do not manually redeploy or poll repeatedly after ordinary Git-backed integration. Follow adopted Directive v1.5 and task boundaries. If required checks cannot be observed, report the limitation; do not mark passed. K.1 documentation review did not run build/CI or verify a live deployment.
 
-## GitHub Connector Checks
+## Targeted route checks
 
-Verify these repo files exist and contain expected settings.
+When relevant, verify `/`, `/tools`, `/collections`, `/brands`, an affected `/tools/<slug>`, `/tools/<slug>/embed`, `/admin/tool-builder`, `/admin/collection-builder` and `/tools.json` on the intended deployment. The public JSON route must reflect intended safe data; static route checks do not establish browser interactivity, privacy or authentication. `/admin` source explicitly notes no auth; do not assume private access.
 
-| File | Check |
+For embeds, test the actual host origin and nested framing behavior with the generated snippet. Check responsive sizing, visible controls, navigation and CTA destination. A successful direct fetch is not an iframe compatibility test; do not weaken CSP without specific authorization. Standalone link fallback is appropriate when unsupported.
+
+## Failure triage
+
+| Symptom | Focused check |
 |---|---|
-| `package.json` | Includes `prebuild`, `build`, and `validate:data` scripts |
-| `next.config.js` | Keeps `output: "export"` and `images: { unoptimized: true }` |
-| `scripts/sync-public-tools.js` | Copies `data/tools.json` to `public/tools.json` |
-| `scripts/validate-data.js` | Validates tools, collections, runners, and optional tag taxonomy |
-| `data/tools.json` | Valid JSON array of tool objects |
-| `data/collections.json` | Valid JSON array of collection objects |
-| `data/tag-taxonomy.json` | Includes `allowedTags`; may include groups and deprecated mappings |
-| `app/admin/collection-builder/page.tsx` | Imports and renders `CollectionBuilder` |
-| `components/collection-builder.tsx` | Fetches `/tools.json` client-side and outputs collection JSON |
+| Build failed | Existing CI or Vercel error log; affected source and dependency/TypeScript/static export compatibility |
+| `/tools.json` absent | npm build lifecycle and `scripts/sync-public-tools.js` output |
+| Builder lacks entries | Browser fetch of public JSON, actual deployed source, client errors |
+| Wrong link/metadata | Current `lib/generators.ts`, `app/layout.tsx`, route config and approved canonical destination |
+| Registry overwrite | Stop; inspect `scripts/project-registries-to-public-data.js` and scoped diff; preserve unrelated work |
+| Embed fails | Host/ancestor restrictions, actual embed URL and target environment; hold unsupported snippets |
 
-## Expected Package Scripts
+## Completion evidence
 
-`package.json` should include:
-
-```json
-{
-  "prebuild": "node scripts/sync-public-tools.js",
-  "build": "next build",
-  "validate:data": "node scripts/validate-data.js"
-}
-```
-
-`prebuild` should run automatically when the Vercel build runs `next build` through npm lifecycle behavior.
-
-## Vercel Connector Checks
-
-Use the Vercel connector to verify the latest deployment.
-
-| Check | Expected |
-|---|---|
-| Latest deployment status | Ready / successful |
-| Build logs | `prebuild` runs before `next build` |
-| Build logs | `public/tools.json` generation message appears |
-| Build logs | No TypeScript failure |
-| Build logs | No static export failure |
-| Homepage fetch | `https://core-tools.vercel.app` returns success |
-| Tools fetch | `/tools` returns success |
-| Collections fetch | `/collections` returns success |
-| Admin fetch | `/admin` returns success |
-| Collection Builder fetch | `/admin/collection-builder` returns success |
-| Tools JSON fetch | `/tools.json` returns generated JSON |
-
-## Route Fetch Targets
-
-Use Vercel connector URL fetch checks for:
-
-```txt
-https://core-tools.vercel.app
-https://core-tools.vercel.app/tools
-https://core-tools.vercel.app/collections
-https://core-tools.vercel.app/admin
-https://core-tools.vercel.app/admin/collection-builder
-https://core-tools.vercel.app/tools.json
-```
-
-## Not Connector-Verifiable Yet
-
-These checks are not fully connector-verifiable unless GitHub Actions or another CI layer is added:
-
-| Check | Automation to Add Later |
-|---|---|
-| Data validation on every push | GitHub Actions workflow running `npm run validate:data` |
-| Build validation on every push | GitHub Actions workflow running the Vercel-equivalent build |
-| Route response snapshots | Playwright or curl-based workflow against deployed URLs |
-| JSON schema validation reports | CI artifact from `scripts/validate-data.js` |
-
-## Failure Triage
-
-| Symptom | Likely Cause | Connector Check | Fix |
-|---|---|---|---|
-| Deployment failed | Build or TypeScript error | Vercel build logs | Fix logged error and redeploy |
-| `/tools.json` missing | `prebuild` did not run or script failed | Vercel build logs + GitHub script check | Verify `prebuild` and `scripts/sync-public-tools.js` |
-| Collection Builder loads but no tools | `/tools.json` missing or unreadable | Vercel fetch `/tools.json` | Confirm generated JSON exists in deployment |
-| Metadata still `example.com` | `app/layout.tsx` not updated | GitHub fetch `app/layout.tsx` | Set canonical `metadataBase` |
-| Embed generator still uses env var | `lib/generators.ts` not updated | GitHub fetch `lib/generators.ts` | Hardcode canonical base |
-| Validation script missing or not wired | Missing script or package command | GitHub fetch `package.json` and `scripts/validate-data.js` | Add `validate:data` and script file |
-
-## Deploy-Ready Definition
-
-A deployment is considered connector-verified when:
-
-- GitHub connector confirms required files and scripts.
-- Vercel connector confirms latest deployment is successful.
-- Vercel build logs show generated `public/tools.json`.
-- Vercel URL fetch checks pass for public, admin, and JSON routes.
-- No connector-visible static export, TypeScript, or route failures remain.
+Record source SHA, mandatory CI result, actual production deployment/alias and only the runtime checks material to the request. Distinguish source verified, built, integrated, deployed and runtime verified. Documentation-only delivery needs no production deployment. Preserve existing branch protections and stop unexpected external write failures without retrying or changing method without authorization.
