@@ -1,0 +1,3115 @@
+{
+  "schema_version": "1.1.0",
+  "name": "EAM Interactive Tool Library",
+  "generated_date": "2026-12-27",
+  "project": "EAM Core-Tools | ToolForge OS & Digital Products",
+  "artifact_type": "portable_distribution_snapshot",
+  "authoritative_sources": {
+    "distribution_inventory": "https://app.notion.com/p/36b4bc1bd63c80538ecfca77f6b30e16",
+    "data_source_id": "36b4bc1b-d63c-806a-8514-000ba8b0df2b",
+    "application_inventory": "https://app.notion.com/p/3154bc1bd63c80cd91e9f5c128eb13e8",
+    "resource_intelligence": "https://github.com/JFeimster/ResourceGrid",
+    "knowledge_guide": "https://docs.google.com/document/d/1Z5ppr2SL2Fy3McupWAn4YE_N9un6JdIBNntEuySeZoA/edit"
+  },
+  "usage_rules": [
+    "Not a replacement canonical registry. Refresh against source before publication.",
+    "Use standalone URLs and linked artwork by default. Never execute or publish HTML automatically.",
+    "Host_verified is false for every row because no new browser verification was performed; raw Notion compatibility is retained separately.",
+    "For social, newsletters and groups use direct links. Suggested channels are distribution targets, not proof of iframe support.",
+    "Null denotes unavailable or unconfirmed data; empty arrays denote no exported relationship or asset.",
+    "Promotional artwork references are selective, not an exhaustive media export.",
+    "Source-generated snippets for the three platforms are reconstructed from the documented generators, not a byte-for-byte Notion export.",
+    "Descriptions and draft captions are editorial summaries; do not claim funding approval or underwriting."
+  ],
+  "recommended_future_fields": {
+    "resourcegrid_id": "Canonical ResourceGrid entity ID after exact matching",
+    "audience_personas": "Controlled persona labels",
+    "topics": "SEO and editorial matching terms",
+    "conversion_goal": "Funding application, partner signup, resource access or education",
+    "channel_variants": "Approved captions, tracked links and CTA by channel",
+    "verification_evidence": "Host URL, viewport, date, observed result, evidence reference",
+    "asset_variants": "Asset ID, role, URL, dimensions, alt text, version and rights",
+    "source_revision": "Repository commit or registry version",
+    "privacy_and_permissions": "Storage, input sensitivity, access requirements and allowed parent origins"
+  },
+  "summary": {
+    "records": 41,
+    "standalone_urls": 39,
+    "embed_urls": 25,
+    "html_snippets": 25,
+    "host_verified_in_export": 0,
+    "unresolved_destinations": 2,
+    "records_with_artwork": 29,
+    "records_with_application_relations": 6
+  },
+  "resources": [
+    {
+      "id": "notion-4434bc1bd63c8137a92fe28606b25fa2",
+      "notion_url": "https://app.notion.com/p/4434bc1bd63c8137a92fe28606b25fa2",
+      "name": "Capability Discovery",
+      "platform": "Capability Lab",
+      "source_tool_id": "discover",
+      "resource_kind": "interactive_tool",
+      "categories": [
+        "Assessment",
+        "Widget / Embed"
+      ],
+      "description": "Identify the operational or commercial capability worth testing next.",
+      "standalone_url": "https://capabilitylab.vercel.app/discover/",
+      "source": {
+        "repository_url": "https://github.com/JFeimster/capability-lab",
+        "registry_url": "https://github.com/JFeimster/capability-lab/blob/main/site/data/tools.registry.json",
+        "embed_generator_url": "https://capabilitylab.vercel.app/embed/",
+        "publisher_url": "https://capabilitylab.vercel.app/publisher/",
+        "resourcegrid_id": null
+      },
+      "distribution": {
+        "suggested_channels": [
+          "Wix Blog",
+          "Wix Pages",
+          "Groups",
+          "LinkedIn",
+          "Newsletters",
+          "Partner Sites"
+        ],
+        "cta_label": "Explore Capability Discovery",
+        "suggested_caption": "Identify the operational or commercial capability worth testing next. https://capabilitylab.vercel.app/discover/",
+        "caption_provenance": "draft_from_description",
+        "preferred_format": "standalone_link",
+        "promotional_assets": [
+          {
+            "url": "https://capabilitylab.vercel.app/assets/images/social-cover.png",
+            "role": "shared_cover",
+            "provenance": "source_registry_or_repository"
+          }
+        ],
+        "commercial_cta_url": null
+      },
+      "embed": {
+        "mode": "candidate",
+        "url": "https://capabilitylab.vercel.app/discover/?utm_source=wix&utm_medium=article&utm_campaign=capability-lab&utm_content=discover&embed=1",
+        "html": "<iframe src=\"https://capabilitylab.vercel.app/discover/?utm_source=wix&amp;utm_medium=article&amp;utm_campaign=capability-lab&amp;utm_content=discover&amp;embed=1\" title=\"Capability Discovery\" width=\"100%\" height=\"1200\" loading=\"lazy\" allow=\"clipboard-write\" style=\"border:0;width:100%;max-width:940px;margin:0 auto;max-height:1200px\"></iframe>\n<a href=\"https://capabilitylab.vercel.app/discover/?utm_source=wix&amp;utm_medium=article&amp;utm_campaign=capability-lab&amp;utm_content=discover\">Open Capability Discovery standalone</a>",
+        "html_provenance": "reconstructed_from_source_generator",
+        "width": "100%",
+        "max_width_px": 940,
+        "height_px": 1200,
+        "standalone_fallback": "https://capabilitylab.vercel.app/discover/",
+        "host_verified": false,
+        "last_verified": null,
+        "notion_compatibility": "Unverified",
+        "limitations": "Host framing, mobile layout, clipboard and downloads require testing.",
+        "source_default_height_px": 1500
+      },
+      "relations": {
+        "applications": [],
+        "templates": [],
+        "digital_products": [
+          "https://app.notion.com/p/4434bc1bd63c816083e6f9bb2b10b91f"
+        ],
+        "content_calendar": [
+          "https://app.notion.com/p/4374bc1bd63c81d4afa2ea8d32470fc3",
+          "https://app.notion.com/p/41d4bc1bd63c80e2a051c14788e25dea"
+        ]
+      },
+      "notion_status": "Needs Review",
+      "export_review_status": "needs_review",
+      "provenance": {
+        "notion_read_date": "2026-12-27",
+        "legacy_record": false,
+        "live_browser_tested": false
+      }
+    },
+    {
+      "id": "notion-4434bc1bd63c81ff8f47f99e5135cf08",
+      "notion_url": "https://app.notion.com/p/4434bc1bd63c81ff8f47f99e5135cf08",
+      "name": "Private vs Public Advisor",
+      "platform": "Capability Lab",
+      "source_tool_id": "distribution",
+      "resource_kind": "interactive_tool",
+      "categories": [
+        "Advisor",
+        "Widget / Embed"
+      ],
+      "description": "Choose a private, controlled or wider distribution pathway based on evidence and readiness.",
+      "standalone_url": "https://capabilitylab.vercel.app/distribution/",
+      "source": {
+        "repository_url": "https://github.com/JFeimster/capability-lab",
+        "registry_url": "https://github.com/JFeimster/capability-lab/blob/main/site/data/tools.registry.json",
+        "embed_generator_url": "https://capabilitylab.vercel.app/embed/",
+        "publisher_url": "https://capabilitylab.vercel.app/publisher/",
+        "resourcegrid_id": null
+      },
+      "distribution": {
+        "suggested_channels": [
+          "Wix Blog",
+          "Wix Pages",
+          "Groups",
+          "LinkedIn",
+          "Newsletters",
+          "Partner Sites"
+        ],
+        "cta_label": "Explore Private vs Public Advisor",
+        "suggested_caption": "Choose a private, controlled or wider distribution pathway based on evidence and readiness. https://capabilitylab.vercel.app/distribution/",
+        "caption_provenance": "draft_from_description",
+        "preferred_format": "standalone_link",
+        "promotional_assets": [
+          {
+            "url": "https://capabilitylab.vercel.app/assets/images/social-cover.png",
+            "role": "shared_cover",
+            "provenance": "source_registry_or_repository"
+          }
+        ],
+        "commercial_cta_url": null
+      },
+      "embed": {
+        "mode": "candidate",
+        "url": "https://capabilitylab.vercel.app/distribution/?utm_source=wix&utm_medium=article&utm_campaign=capability-lab&utm_content=distribution&embed=1",
+        "html": "<iframe src=\"https://capabilitylab.vercel.app/distribution/?utm_source=wix&amp;utm_medium=article&amp;utm_campaign=capability-lab&amp;utm_content=distribution&amp;embed=1\" title=\"Private vs Public Advisor\" width=\"100%\" height=\"1200\" loading=\"lazy\" allow=\"clipboard-write\" style=\"border:0;width:100%;max-width:940px;margin:0 auto;max-height:1200px\"></iframe>\n<a href=\"https://capabilitylab.vercel.app/distribution/?utm_source=wix&amp;utm_medium=article&amp;utm_campaign=capability-lab&amp;utm_content=distribution\">Open Private vs Public Advisor standalone</a>",
+        "html_provenance": "reconstructed_from_source_generator",
+        "width": "100%",
+        "max_width_px": 940,
+        "height_px": 1200,
+        "standalone_fallback": "https://capabilitylab.vercel.app/distribution/",
+        "host_verified": false,
+        "last_verified": null,
+        "notion_compatibility": "Unverified",
+        "limitations": "Host framing, mobile layout, clipboard and downloads require testing.",
+        "source_default_height_px": 1650
+      },
+      "relations": {
+        "applications": [],
+        "templates": [],
+        "digital_products": [
+          "https://app.notion.com/p/4434bc1bd63c813cadfaf9e3fa1b0512"
+        ],
+        "content_calendar": [
+          "https://app.notion.com/p/4374bc1bd63c81d4afa2ea8d32470fc3"
+        ]
+      },
+      "notion_status": "Needs Review",
+      "export_review_status": "needs_review",
+      "provenance": {
+        "notion_read_date": "2026-12-27",
+        "legacy_record": false,
+        "live_browser_tested": false
+      }
+    },
+    {
+      "id": "notion-4434bc1bd63c8101829bf02436ed73ee",
+      "notion_url": "https://app.notion.com/p/4434bc1bd63c8101829bf02436ed73ee",
+      "name": "Capability Value Scorecard",
+      "platform": "Capability Lab",
+      "source_tool_id": "value",
+      "resource_kind": "interactive_tool",
+      "categories": [
+        "Calculator",
+        "Widget / Embed"
+      ],
+      "description": "Model recovered capacity, costs, evidence and strategic differentiation.",
+      "standalone_url": "https://capabilitylab.vercel.app/value/",
+      "source": {
+        "repository_url": "https://github.com/JFeimster/capability-lab",
+        "registry_url": "https://github.com/JFeimster/capability-lab/blob/main/site/data/tools.registry.json",
+        "embed_generator_url": "https://capabilitylab.vercel.app/embed/",
+        "publisher_url": "https://capabilitylab.vercel.app/publisher/",
+        "resourcegrid_id": null
+      },
+      "distribution": {
+        "suggested_channels": [
+          "Wix Blog",
+          "Wix Pages",
+          "Groups",
+          "LinkedIn",
+          "Newsletters",
+          "Partner Sites"
+        ],
+        "cta_label": "Explore Capability Value Scorecard",
+        "suggested_caption": "Model recovered capacity, costs, evidence and strategic differentiation. https://capabilitylab.vercel.app/value/",
+        "caption_provenance": "draft_from_description",
+        "preferred_format": "standalone_link",
+        "promotional_assets": [
+          {
+            "url": "https://capabilitylab.vercel.app/assets/images/social-cover.png",
+            "role": "shared_cover",
+            "provenance": "source_registry_or_repository"
+          }
+        ],
+        "commercial_cta_url": null
+      },
+      "embed": {
+        "mode": "candidate",
+        "url": "https://capabilitylab.vercel.app/value/?utm_source=wix&utm_medium=article&utm_campaign=capability-lab&utm_content=value&embed=1",
+        "html": "<iframe src=\"https://capabilitylab.vercel.app/value/?utm_source=wix&amp;utm_medium=article&amp;utm_campaign=capability-lab&amp;utm_content=value&amp;embed=1\" title=\"Capability Value Scorecard\" width=\"100%\" height=\"1200\" loading=\"lazy\" allow=\"clipboard-write\" style=\"border:0;width:100%;max-width:940px;margin:0 auto;max-height:1200px\"></iframe>\n<a href=\"https://capabilitylab.vercel.app/value/?utm_source=wix&amp;utm_medium=article&amp;utm_campaign=capability-lab&amp;utm_content=value\">Open Capability Value Scorecard standalone</a>",
+        "html_provenance": "reconstructed_from_source_generator",
+        "width": "100%",
+        "max_width_px": 940,
+        "height_px": 1200,
+        "standalone_fallback": "https://capabilitylab.vercel.app/value/",
+        "host_verified": false,
+        "last_verified": null,
+        "notion_compatibility": "Unverified",
+        "limitations": "Host framing, mobile layout, clipboard and downloads require testing.",
+        "source_default_height_px": 1800
+      },
+      "relations": {
+        "applications": [],
+        "templates": [],
+        "digital_products": [
+          "https://app.notion.com/p/4434bc1bd63c816083e6f9bb2b10b91f"
+        ],
+        "content_calendar": [
+          "https://app.notion.com/p/4374bc1bd63c81d4afa2ea8d32470fc3"
+        ]
+      },
+      "notion_status": "Needs Review",
+      "export_review_status": "needs_review",
+      "provenance": {
+        "notion_read_date": "2026-12-27",
+        "legacy_record": false,
+        "live_browser_tested": false
+      }
+    },
+    {
+      "id": "notion-4434bc1bd63c812db906db8ab9e525ad",
+      "notion_url": "https://app.notion.com/p/4434bc1bd63c812db906db8ab9e525ad",
+      "name": "Business Case",
+      "platform": "Capability Lab",
+      "source_tool_id": "business-case",
+      "resource_kind": "interactive_tool",
+      "categories": [
+        "Interactive Workspace",
+        "Widget / Embed"
+      ],
+      "description": "Combine all three assessments into a portable planning report.",
+      "standalone_url": "https://capabilitylab.vercel.app/business-case/",
+      "source": {
+        "repository_url": "https://github.com/JFeimster/capability-lab",
+        "registry_url": "https://github.com/JFeimster/capability-lab/blob/main/site/data/tools.registry.json",
+        "embed_generator_url": "https://capabilitylab.vercel.app/embed/",
+        "publisher_url": "https://capabilitylab.vercel.app/publisher/",
+        "resourcegrid_id": null
+      },
+      "distribution": {
+        "suggested_channels": [
+          "Wix Blog",
+          "Wix Pages",
+          "Groups",
+          "LinkedIn",
+          "Newsletters",
+          "Partner Sites"
+        ],
+        "cta_label": "Explore Business Case",
+        "suggested_caption": "Combine all three assessments into a portable planning report. https://capabilitylab.vercel.app/business-case/",
+        "caption_provenance": "draft_from_description",
+        "preferred_format": "standalone_link",
+        "promotional_assets": [
+          {
+            "url": "https://capabilitylab.vercel.app/assets/images/social-cover.png",
+            "role": "shared_cover",
+            "provenance": "source_registry_or_repository"
+          }
+        ],
+        "commercial_cta_url": null
+      },
+      "embed": {
+        "mode": "candidate",
+        "url": "https://capabilitylab.vercel.app/business-case/?utm_source=wix&utm_medium=article&utm_campaign=capability-lab&utm_content=business-case&embed=1",
+        "html": "<iframe src=\"https://capabilitylab.vercel.app/business-case/?utm_source=wix&amp;utm_medium=article&amp;utm_campaign=capability-lab&amp;utm_content=business-case&amp;embed=1\" title=\"Business Case\" width=\"100%\" height=\"1200\" loading=\"lazy\" allow=\"clipboard-write\" style=\"border:0;width:100%;max-width:940px;margin:0 auto;max-height:1200px\"></iframe>\n<a href=\"https://capabilitylab.vercel.app/business-case/?utm_source=wix&amp;utm_medium=article&amp;utm_campaign=capability-lab&amp;utm_content=business-case\">Open Business Case standalone</a>",
+        "html_provenance": "reconstructed_from_source_generator",
+        "width": "100%",
+        "max_width_px": 940,
+        "height_px": 1200,
+        "standalone_fallback": "https://capabilitylab.vercel.app/business-case/",
+        "host_verified": false,
+        "last_verified": null,
+        "notion_compatibility": "Unverified",
+        "limitations": "Host framing, mobile layout, clipboard and downloads require testing.",
+        "source_default_height_px": 2900
+      },
+      "relations": {
+        "applications": [],
+        "templates": [],
+        "digital_products": [
+          "https://app.notion.com/p/4434bc1bd63c816083e6f9bb2b10b91f"
+        ],
+        "content_calendar": [
+          "https://app.notion.com/p/4374bc1bd63c81d4afa2ea8d32470fc3",
+          "https://app.notion.com/p/41d4bc1bd63c80e2a051c14788e25dea"
+        ]
+      },
+      "notion_status": "Needs Review",
+      "export_review_status": "needs_review",
+      "provenance": {
+        "notion_read_date": "2026-12-27",
+        "legacy_record": false,
+        "live_browser_tested": false
+      }
+    },
+    {
+      "id": "notion-4434bc1bd63c81b0b606d046df4f85db",
+      "notion_url": "https://app.notion.com/p/4434bc1bd63c81b0b606d046df4f85db",
+      "name": "Opportunity Comparison",
+      "platform": "Capability Lab",
+      "source_tool_id": "compare",
+      "resource_kind": "interactive_tool",
+      "categories": [
+        "Interactive Workspace"
+      ],
+      "description": "Rank and compare capability opportunities using evidence and feasibility.",
+      "standalone_url": "https://capabilitylab.vercel.app/compare/",
+      "source": {
+        "repository_url": "https://github.com/JFeimster/capability-lab",
+        "registry_url": "https://github.com/JFeimster/capability-lab/blob/main/site/data/tools.registry.json",
+        "embed_generator_url": null,
+        "publisher_url": "https://capabilitylab.vercel.app/publisher/",
+        "resourcegrid_id": null
+      },
+      "distribution": {
+        "suggested_channels": [
+          "Wix Blog",
+          "Wix Pages",
+          "Groups",
+          "LinkedIn",
+          "Newsletters",
+          "Partner Sites"
+        ],
+        "cta_label": "Explore Opportunity Comparison",
+        "suggested_caption": "Rank and compare capability opportunities using evidence and feasibility. https://capabilitylab.vercel.app/compare/",
+        "caption_provenance": "draft_from_description",
+        "preferred_format": "standalone_link",
+        "promotional_assets": [],
+        "commercial_cta_url": null
+      },
+      "embed": {
+        "mode": "link_only",
+        "url": null,
+        "html": null,
+        "html_provenance": null,
+        "width": null,
+        "max_width_px": null,
+        "height_px": null,
+        "standalone_fallback": "https://capabilitylab.vercel.app/compare/",
+        "host_verified": false,
+        "last_verified": null,
+        "notion_compatibility": "Unsupported",
+        "limitations": "Outside original four-tool embed generator; no compact configuration established."
+      },
+      "relations": {
+        "applications": [],
+        "templates": [],
+        "digital_products": [
+          "https://app.notion.com/p/4434bc1bd63c816083e6f9bb2b10b91f"
+        ],
+        "content_calendar": [
+          "https://app.notion.com/p/4374bc1bd63c81d4afa2ea8d32470fc3"
+        ]
+      },
+      "notion_status": "Link Only",
+      "export_review_status": "link_reference",
+      "provenance": {
+        "notion_read_date": "2026-12-27",
+        "legacy_record": false,
+        "live_browser_tested": false
+      }
+    },
+    {
+      "id": "notion-4434bc1bd63c81ddb259cc026d4ed35d",
+      "notion_url": "https://app.notion.com/p/4434bc1bd63c81ddb259cc026d4ed35d",
+      "name": "Productization Assessment",
+      "platform": "Capability Lab",
+      "source_tool_id": "productization",
+      "resource_kind": "interactive_tool",
+      "categories": [
+        "Assessment"
+      ],
+      "description": "Assess readiness for controlled or external product distribution.",
+      "standalone_url": "https://capabilitylab.vercel.app/productization/",
+      "source": {
+        "repository_url": "https://github.com/JFeimster/capability-lab",
+        "registry_url": "https://github.com/JFeimster/capability-lab/blob/main/site/data/tools.registry.json",
+        "embed_generator_url": null,
+        "publisher_url": "https://capabilitylab.vercel.app/publisher/",
+        "resourcegrid_id": null
+      },
+      "distribution": {
+        "suggested_channels": [
+          "Wix Blog",
+          "Wix Pages",
+          "Groups",
+          "LinkedIn",
+          "Newsletters",
+          "Partner Sites"
+        ],
+        "cta_label": "Explore Productization Assessment",
+        "suggested_caption": "Assess readiness for controlled or external product distribution. https://capabilitylab.vercel.app/productization/",
+        "caption_provenance": "draft_from_description",
+        "preferred_format": "standalone_link",
+        "promotional_assets": [],
+        "commercial_cta_url": null
+      },
+      "embed": {
+        "mode": "link_only",
+        "url": null,
+        "html": null,
+        "html_provenance": null,
+        "width": null,
+        "max_width_px": null,
+        "height_px": null,
+        "standalone_fallback": "https://capabilitylab.vercel.app/productization/",
+        "host_verified": false,
+        "last_verified": null,
+        "notion_compatibility": "Unsupported",
+        "limitations": "Outside original four-tool embed generator; no compact configuration established."
+      },
+      "relations": {
+        "applications": [],
+        "templates": [],
+        "digital_products": [
+          "https://app.notion.com/p/4434bc1bd63c813cadfaf9e3fa1b0512"
+        ],
+        "content_calendar": [
+          "https://app.notion.com/p/4374bc1bd63c81d4afa2ea8d32470fc3"
+        ]
+      },
+      "notion_status": "Link Only",
+      "export_review_status": "link_reference",
+      "provenance": {
+        "notion_read_date": "2026-12-27",
+        "legacy_record": false,
+        "live_browser_tested": false
+      }
+    },
+    {
+      "id": "notion-4434bc1bd63c815e96c9e5e2daff747b",
+      "notion_url": "https://app.notion.com/p/4434bc1bd63c815e96c9e5e2daff747b",
+      "name": "Implementation Workspace",
+      "platform": "Capability Lab",
+      "source_tool_id": "reports-#implementation-pilot",
+      "resource_kind": "interactive_tool",
+      "categories": [
+        "Interactive Workspace"
+      ],
+      "description": "Record pilot milestones and reviewer evidence and compare baseline and observed metrics.",
+      "standalone_url": "https://capabilitylab.vercel.app/reports/#implementation-pilot",
+      "source": {
+        "repository_url": "https://github.com/JFeimster/capability-lab",
+        "registry_url": "https://github.com/JFeimster/capability-lab/blob/main/site/data/tools.registry.json",
+        "embed_generator_url": null,
+        "publisher_url": "https://capabilitylab.vercel.app/publisher/",
+        "resourcegrid_id": null
+      },
+      "distribution": {
+        "suggested_channels": [
+          "Wix Blog",
+          "Wix Pages",
+          "Groups",
+          "LinkedIn",
+          "Newsletters",
+          "Partner Sites"
+        ],
+        "cta_label": "Explore Implementation Workspace",
+        "suggested_caption": "Record pilot milestones and reviewer evidence and compare baseline and observed metrics. https://capabilitylab.vercel.app/reports/#implementation-pilot",
+        "caption_provenance": "draft_from_description",
+        "preferred_format": "standalone_link",
+        "promotional_assets": [],
+        "commercial_cta_url": null
+      },
+      "embed": {
+        "mode": "link_only",
+        "url": null,
+        "html": null,
+        "html_provenance": null,
+        "width": null,
+        "max_width_px": null,
+        "height_px": null,
+        "standalone_fallback": "https://capabilitylab.vercel.app/reports/#implementation-pilot",
+        "host_verified": false,
+        "last_verified": null,
+        "notion_compatibility": "Unsupported",
+        "limitations": "Outside original four-tool embed generator; no compact configuration established."
+      },
+      "relations": {
+        "applications": [],
+        "templates": [
+          "https://app.notion.com/p/4434bc1bd63c81298a2ed45cb81f3ed5",
+          "https://app.notion.com/p/4434bc1bd63c8137928fee46df0518a8"
+        ],
+        "digital_products": [
+          "https://app.notion.com/p/4434bc1bd63c81fdadf0f485dea47863"
+        ],
+        "content_calendar": [
+          "https://app.notion.com/p/39e4bc1bd63c805ca06ef76a89a10104"
+        ]
+      },
+      "notion_status": "Link Only",
+      "export_review_status": "link_reference",
+      "provenance": {
+        "notion_read_date": "2026-12-27",
+        "legacy_record": false,
+        "live_browser_tested": false
+      }
+    },
+    {
+      "id": "notion-4434bc1bd63c818ea03ec8d3507e662f",
+      "notion_url": "https://app.notion.com/p/4434bc1bd63c818ea03ec8d3507e662f",
+      "name": "Implementation Kit Library",
+      "platform": "Capability Lab",
+      "source_tool_id": "playbooks",
+      "resource_kind": "resource_collection",
+      "categories": [
+        "Resource Collection"
+      ],
+      "description": "Access eight implementation kits and 48 source files.",
+      "standalone_url": "https://capabilitylab.vercel.app/playbooks/",
+      "source": {
+        "repository_url": "https://github.com/JFeimster/capability-lab",
+        "registry_url": "https://github.com/JFeimster/capability-lab/blob/main/site/data/tools.registry.json",
+        "embed_generator_url": null,
+        "publisher_url": "https://capabilitylab.vercel.app/publisher/",
+        "resourcegrid_id": null
+      },
+      "distribution": {
+        "suggested_channels": [
+          "Wix Blog",
+          "Wix Pages",
+          "Groups",
+          "LinkedIn",
+          "Newsletters",
+          "Partner Sites"
+        ],
+        "cta_label": "Explore Implementation Kit Library",
+        "suggested_caption": "Access eight implementation kits and 48 source files. https://capabilitylab.vercel.app/playbooks/",
+        "caption_provenance": "draft_from_description",
+        "preferred_format": "standalone_link",
+        "promotional_assets": [],
+        "commercial_cta_url": null
+      },
+      "embed": {
+        "mode": "link_only",
+        "url": null,
+        "html": null,
+        "html_provenance": null,
+        "width": null,
+        "max_width_px": null,
+        "height_px": null,
+        "standalone_fallback": "https://capabilitylab.vercel.app/playbooks/",
+        "host_verified": false,
+        "last_verified": null,
+        "notion_compatibility": "Unsupported",
+        "limitations": "Outside original four-tool embed generator; no compact configuration established."
+      },
+      "relations": {
+        "applications": [],
+        "templates": [
+          "https://app.notion.com/p/4434bc1bd63c814fa3a5fdbb06547f44",
+          "https://app.notion.com/p/4434bc1bd63c8128b88bd62f21d175dc",
+          "https://app.notion.com/p/4434bc1bd63c81298a2ed45cb81f3ed5",
+          "https://app.notion.com/p/4434bc1bd63c8137928fee46df0518a8",
+          "https://app.notion.com/p/4434bc1bd63c8191bfa6ca49fc134cdc"
+        ],
+        "digital_products": [
+          "https://app.notion.com/p/4434bc1bd63c81fdadf0f485dea47863",
+          "https://app.notion.com/p/4434bc1bd63c816083e6f9bb2b10b91f",
+          "https://app.notion.com/p/4434bc1bd63c813cadfaf9e3fa1b0512",
+          "https://app.notion.com/p/4434bc1bd63c81559777db21a879ebe5"
+        ],
+        "content_calendar": [
+          "https://app.notion.com/p/41d4bc1bd63c80218142de1330c42165",
+          "https://app.notion.com/p/41d4bc1bd63c802384e4c2156e608a2c"
+        ]
+      },
+      "notion_status": "Link Only",
+      "export_review_status": "link_reference",
+      "provenance": {
+        "notion_read_date": "2026-12-27",
+        "legacy_record": false,
+        "live_browser_tested": false
+      }
+    },
+    {
+      "id": "notion-4434bc1bd63c814fad44e0ea17dc092f",
+      "notion_url": "https://app.notion.com/p/4434bc1bd63c814fad44e0ea17dc092f",
+      "name": "Developer Resources",
+      "platform": "Capability Lab",
+      "source_tool_id": "developers",
+      "resource_kind": "resource_collection",
+      "categories": [
+        "Resource Collection"
+      ],
+      "description": "Find integration contracts and developer documentation.",
+      "standalone_url": "https://capabilitylab.vercel.app/developers/",
+      "source": {
+        "repository_url": "https://github.com/JFeimster/capability-lab",
+        "registry_url": "https://github.com/JFeimster/capability-lab/blob/main/site/data/tools.registry.json",
+        "embed_generator_url": null,
+        "publisher_url": "https://capabilitylab.vercel.app/publisher/",
+        "resourcegrid_id": null
+      },
+      "distribution": {
+        "suggested_channels": [
+          "Wix Blog",
+          "Wix Pages",
+          "Groups",
+          "LinkedIn",
+          "Newsletters",
+          "Partner Sites"
+        ],
+        "cta_label": "Explore Developer Resources",
+        "suggested_caption": "Find integration contracts and developer documentation. https://capabilitylab.vercel.app/developers/",
+        "caption_provenance": "draft_from_description",
+        "preferred_format": "standalone_link",
+        "promotional_assets": [],
+        "commercial_cta_url": null
+      },
+      "embed": {
+        "mode": "link_only",
+        "url": null,
+        "html": null,
+        "html_provenance": null,
+        "width": null,
+        "max_width_px": null,
+        "height_px": null,
+        "standalone_fallback": "https://capabilitylab.vercel.app/developers/",
+        "host_verified": false,
+        "last_verified": null,
+        "notion_compatibility": "Unsupported",
+        "limitations": "Outside original four-tool embed generator; no compact configuration established."
+      },
+      "relations": {
+        "applications": [],
+        "templates": [],
+        "digital_products": [],
+        "content_calendar": [
+          "https://app.notion.com/p/41d4bc1bd63c802384e4c2156e608a2c",
+          "https://app.notion.com/p/4374bc1bd63c81018180f046e31212cf"
+        ]
+      },
+      "notion_status": "Link Only",
+      "export_review_status": "link_reference",
+      "provenance": {
+        "notion_read_date": "2026-12-27",
+        "legacy_record": false,
+        "live_browser_tested": false
+      }
+    },
+    {
+      "id": "notion-4434bc1bd63c81b29311f2d6b29224c6",
+      "notion_url": "https://app.notion.com/p/4434bc1bd63c81b29311f2d6b29224c6",
+      "name": "Stack Advisor",
+      "platform": "StackLab",
+      "source_tool_id": "advisor",
+      "resource_kind": "interactive_tool",
+      "categories": [
+        "Advisor",
+        "Widget / Embed"
+      ],
+      "description": "Choose the right AI components for your business problem.",
+      "standalone_url": "https://stacklab-beta.vercel.app/advisor/",
+      "source": {
+        "repository_url": "https://github.com/JFeimster/stacklab",
+        "registry_url": "https://github.com/JFeimster/stacklab/blob/main/data/distribution.registry.v1.json",
+        "embed_generator_url": "https://stacklab-beta.vercel.app/embeds/",
+        "publisher_url": "https://stacklab-beta.vercel.app/distribute/",
+        "resourcegrid_id": null
+      },
+      "distribution": {
+        "suggested_channels": [
+          "Wix Blog",
+          "Wix Pages",
+          "Groups",
+          "LinkedIn",
+          "Newsletters",
+          "Partner Sites"
+        ],
+        "cta_label": "Explore Stack Advisor",
+        "suggested_caption": "Choose the right AI components for your business problem. https://stacklab-beta.vercel.app/advisor/",
+        "caption_provenance": "draft_from_description",
+        "preferred_format": "standalone_link",
+        "promotional_assets": [
+          {
+            "url": "https://stacklab-beta.vercel.app/assets/promotional/stacklab-advisor-thumbnail.webp",
+            "role": "landscape_thumbnail",
+            "provenance": "source_registry_or_repository",
+            "width": 1600,
+            "height": 900,
+            "source_registry": "https://github.com/JFeimster/stacklab/blob/main/data/promotional-assets.registry.v1.json"
+          }
+        ],
+        "commercial_cta_url": null
+      },
+      "embed": {
+        "mode": "candidate",
+        "url": "https://stacklab-beta.vercel.app/advisor/?embed=1&theme=capital-stack",
+        "html": "<div style=\"width:100%;max-width:940px\">\n<iframe src=\"https://stacklab-beta.vercel.app/advisor/?embed=1&amp;theme=capital-stack\" title=\"StackLab Stack Advisor\" width=\"100%\" height=\"960\" loading=\"lazy\" style=\"display:block;max-width:100%;border:0;\" referrerpolicy=\"strict-origin-when-cross-origin\"></iframe>\n<p><a href=\"https://stacklab-beta.vercel.app/advisor/\">Open Stack Advisor in StackLab</a></p>\n</div>",
+        "html_provenance": "reconstructed_from_source_generator",
+        "width": "100%",
+        "max_width_px": 940,
+        "height_px": 960,
+        "standalone_fallback": "https://stacklab-beta.vercel.app/advisor/",
+        "host_verified": false,
+        "last_verified": null,
+        "notion_compatibility": "Unverified",
+        "limitations": "Host framing, mobile layout, clipboard and downloads require testing.",
+        "source_default_height_px": 960
+      },
+      "relations": {
+        "applications": [],
+        "templates": [],
+        "digital_products": [],
+        "content_calendar": [
+          "https://app.notion.com/p/4374bc1bd63c81018180f046e31212cf"
+        ]
+      },
+      "notion_status": "Needs Review",
+      "export_review_status": "needs_review",
+      "provenance": {
+        "notion_read_date": "2026-12-27",
+        "legacy_record": false,
+        "live_browser_tested": false
+      }
+    },
+    {
+      "id": "notion-4434bc1bd63c817f9a37cba2cedd15d2",
+      "notion_url": "https://app.notion.com/p/4434bc1bd63c817f9a37cba2cedd15d2",
+      "name": "Stack Explorer",
+      "platform": "StackLab",
+      "source_tool_id": "explorer",
+      "resource_kind": "interactive_tool",
+      "categories": [
+        "Interactive Workspace",
+        "Widget / Embed"
+      ],
+      "description": "Explore plugins, apps, skills and MCP side by side.",
+      "standalone_url": "https://stacklab-beta.vercel.app/explorer/",
+      "source": {
+        "repository_url": "https://github.com/JFeimster/stacklab",
+        "registry_url": "https://github.com/JFeimster/stacklab/blob/main/data/distribution.registry.v1.json",
+        "embed_generator_url": "https://stacklab-beta.vercel.app/embeds/",
+        "publisher_url": "https://stacklab-beta.vercel.app/distribute/",
+        "resourcegrid_id": null
+      },
+      "distribution": {
+        "suggested_channels": [
+          "Wix Blog",
+          "Wix Pages",
+          "Groups",
+          "LinkedIn",
+          "Newsletters",
+          "Partner Sites"
+        ],
+        "cta_label": "Explore Stack Explorer",
+        "suggested_caption": "Explore plugins, apps, skills and MCP side by side. https://stacklab-beta.vercel.app/explorer/",
+        "caption_provenance": "draft_from_description",
+        "preferred_format": "standalone_link",
+        "promotional_assets": [
+          {
+            "url": "https://stacklab-beta.vercel.app/assets/promotional/stacklab-explorer-thumbnail.webp",
+            "role": "landscape_thumbnail",
+            "provenance": "source_registry_or_repository",
+            "width": 1600,
+            "height": 900,
+            "source_registry": "https://github.com/JFeimster/stacklab/blob/main/data/promotional-assets.registry.v1.json"
+          }
+        ],
+        "commercial_cta_url": null
+      },
+      "embed": {
+        "mode": "candidate",
+        "url": "https://stacklab-beta.vercel.app/explorer/?embed=1&theme=capital-stack",
+        "html": "<div style=\"width:100%;max-width:940px\">\n<iframe src=\"https://stacklab-beta.vercel.app/explorer/?embed=1&amp;theme=capital-stack\" title=\"StackLab Stack Explorer\" width=\"100%\" height=\"1200\" loading=\"lazy\" style=\"display:block;max-width:100%;border:0;\" referrerpolicy=\"strict-origin-when-cross-origin\"></iframe>\n<p><a href=\"https://stacklab-beta.vercel.app/explorer/\">Open Stack Explorer in StackLab</a></p>\n</div>",
+        "html_provenance": "reconstructed_from_source_generator",
+        "width": "100%",
+        "max_width_px": 940,
+        "height_px": 1200,
+        "standalone_fallback": "https://stacklab-beta.vercel.app/explorer/",
+        "host_verified": false,
+        "last_verified": null,
+        "notion_compatibility": "Unverified",
+        "limitations": "Host framing, mobile layout, clipboard and downloads require testing.",
+        "source_default_height_px": 1620
+      },
+      "relations": {
+        "applications": [],
+        "templates": [],
+        "digital_products": [],
+        "content_calendar": [
+          "https://app.notion.com/p/4374bc1bd63c81018180f046e31212cf"
+        ]
+      },
+      "notion_status": "Needs Review",
+      "export_review_status": "needs_review",
+      "provenance": {
+        "notion_read_date": "2026-12-27",
+        "legacy_record": false,
+        "live_browser_tested": false
+      }
+    },
+    {
+      "id": "notion-4434bc1bd63c81bd9e22ce89a5342cb3",
+      "notion_url": "https://app.notion.com/p/4434bc1bd63c81bd9e22ce89a5342cb3",
+      "name": "Stack Economics",
+      "platform": "StackLab",
+      "source_tool_id": "roi",
+      "resource_kind": "interactive_tool",
+      "categories": [
+        "Calculator",
+        "Widget / Embed"
+      ],
+      "description": "Estimate recovered time, capacity value and payback.",
+      "standalone_url": "https://stacklab-beta.vercel.app/roi/",
+      "source": {
+        "repository_url": "https://github.com/JFeimster/stacklab",
+        "registry_url": "https://github.com/JFeimster/stacklab/blob/main/data/distribution.registry.v1.json",
+        "embed_generator_url": "https://stacklab-beta.vercel.app/embeds/",
+        "publisher_url": "https://stacklab-beta.vercel.app/distribute/",
+        "resourcegrid_id": null
+      },
+      "distribution": {
+        "suggested_channels": [
+          "Wix Blog",
+          "Wix Pages",
+          "Groups",
+          "LinkedIn",
+          "Newsletters",
+          "Partner Sites"
+        ],
+        "cta_label": "Explore Stack Economics",
+        "suggested_caption": "Estimate recovered time, capacity value and payback. https://stacklab-beta.vercel.app/roi/",
+        "caption_provenance": "draft_from_description",
+        "preferred_format": "standalone_link",
+        "promotional_assets": [
+          {
+            "url": "https://stacklab-beta.vercel.app/assets/promotional/stacklab-roi-thumbnail.webp",
+            "role": "thumbnail",
+            "width": 1600,
+            "height": 900,
+            "provenance": "source_registry",
+            "source_registry": "https://github.com/JFeimster/stacklab/blob/main/data/promotional-assets.registry.v1.json",
+            "delivery_verified": false
+          }
+        ],
+        "commercial_cta_url": null
+      },
+      "embed": {
+        "mode": "candidate",
+        "url": "https://stacklab-beta.vercel.app/roi/?embed=1&theme=capital-stack",
+        "html": "<div style=\"width:100%;max-width:940px\">\n<iframe src=\"https://stacklab-beta.vercel.app/roi/?embed=1&amp;theme=capital-stack\" title=\"StackLab Stack Economics\" width=\"100%\" height=\"1200\" loading=\"lazy\" style=\"display:block;max-width:100%;border:0;\" referrerpolicy=\"strict-origin-when-cross-origin\"></iframe>\n<p><a href=\"https://stacklab-beta.vercel.app/roi/\">Open Stack Economics in StackLab</a></p>\n</div>",
+        "html_provenance": "reconstructed_from_source_generator",
+        "width": "100%",
+        "max_width_px": 940,
+        "height_px": 1200,
+        "standalone_fallback": "https://stacklab-beta.vercel.app/roi/",
+        "host_verified": false,
+        "last_verified": null,
+        "notion_compatibility": "Unverified",
+        "limitations": "Host framing, mobile layout, clipboard and downloads require testing.",
+        "source_default_height_px": 1740
+      },
+      "relations": {
+        "applications": [],
+        "templates": [],
+        "digital_products": [],
+        "content_calendar": [
+          "https://app.notion.com/p/4374bc1bd63c81018180f046e31212cf"
+        ]
+      },
+      "notion_status": "Needs Review",
+      "export_review_status": "needs_review",
+      "provenance": {
+        "notion_read_date": "2026-12-27",
+        "legacy_record": false,
+        "live_browser_tested": false
+      }
+    },
+    {
+      "id": "notion-4434bc1bd63c81d5b788f97b52bd77ef",
+      "notion_url": "https://app.notion.com/p/4434bc1bd63c81d5b788f97b52bd77ef",
+      "name": "Workflow Forge",
+      "platform": "StackLab",
+      "source_tool_id": "workflow-forge",
+      "resource_kind": "interactive_tool",
+      "categories": [
+        "Interactive Workspace",
+        "Widget / Embed"
+      ],
+      "description": "Design business workflows and approval gates.",
+      "standalone_url": "https://stacklab-beta.vercel.app/workflows/",
+      "source": {
+        "repository_url": "https://github.com/JFeimster/stacklab",
+        "registry_url": "https://github.com/JFeimster/stacklab/blob/main/data/distribution.registry.v1.json",
+        "embed_generator_url": "https://stacklab-beta.vercel.app/embeds/",
+        "publisher_url": "https://stacklab-beta.vercel.app/distribute/",
+        "resourcegrid_id": null
+      },
+      "distribution": {
+        "suggested_channels": [
+          "Wix Blog",
+          "Wix Pages",
+          "Groups",
+          "LinkedIn",
+          "Newsletters",
+          "Partner Sites"
+        ],
+        "cta_label": "Explore Workflow Forge",
+        "suggested_caption": "Design business workflows and approval gates. https://stacklab-beta.vercel.app/workflows/",
+        "caption_provenance": "draft_from_description",
+        "preferred_format": "standalone_link",
+        "promotional_assets": [
+          {
+            "url": "https://stacklab-beta.vercel.app/assets/promotional/stacklab-workflow-forge-thumbnail.webp",
+            "role": "thumbnail",
+            "width": 1600,
+            "height": 900,
+            "provenance": "source_registry",
+            "source_registry": "https://github.com/JFeimster/stacklab/blob/main/data/promotional-assets.registry.v1.json",
+            "delivery_verified": false
+          }
+        ],
+        "commercial_cta_url": null
+      },
+      "embed": {
+        "mode": "conditional",
+        "url": "https://stacklab-beta.vercel.app/workflows/?embed=1&theme=capital-stack",
+        "html": "<div style=\"width:100%;max-width:940px\">\n<iframe src=\"https://stacklab-beta.vercel.app/workflows/?embed=1&amp;theme=capital-stack\" title=\"StackLab Workflow Forge\" width=\"100%\" height=\"1200\" loading=\"lazy\" style=\"display:block;max-width:100%;border:0;\" referrerpolicy=\"strict-origin-when-cross-origin\"></iframe>\n<p><a href=\"https://stacklab-beta.vercel.app/workflows/\">Open Workflow Forge in StackLab</a></p>\n</div>",
+        "html_provenance": "reconstructed_from_source_generator",
+        "width": "100%",
+        "max_width_px": 940,
+        "height_px": 1200,
+        "standalone_fallback": "https://stacklab-beta.vercel.app/workflows/",
+        "host_verified": false,
+        "last_verified": null,
+        "notion_compatibility": "Unverified",
+        "limitations": "Browser storage and project handoffs may fail in iframe; use standalone.",
+        "source_default_height_px": 1350
+      },
+      "relations": {
+        "applications": [],
+        "templates": [],
+        "digital_products": [],
+        "content_calendar": [
+          "https://app.notion.com/p/4374bc1bd63c81018180f046e31212cf"
+        ]
+      },
+      "notion_status": "Needs Review",
+      "export_review_status": "needs_review",
+      "provenance": {
+        "notion_read_date": "2026-12-27",
+        "legacy_record": false,
+        "live_browser_tested": false
+      }
+    },
+    {
+      "id": "notion-4434bc1bd63c818a82ecf130d8a1c321",
+      "notion_url": "https://app.notion.com/p/4434bc1bd63c818a82ecf130d8a1c321",
+      "name": "SkillSmith",
+      "platform": "StackLab",
+      "source_tool_id": "skillsmith",
+      "resource_kind": "interactive_tool",
+      "categories": [
+        "Interactive Workspace",
+        "Widget / Embed"
+      ],
+      "description": "Create a draft reusable skill.",
+      "standalone_url": "https://stacklab-beta.vercel.app/skills/",
+      "source": {
+        "repository_url": "https://github.com/JFeimster/stacklab",
+        "registry_url": "https://github.com/JFeimster/stacklab/blob/main/data/distribution.registry.v1.json",
+        "embed_generator_url": "https://stacklab-beta.vercel.app/embeds/",
+        "publisher_url": "https://stacklab-beta.vercel.app/distribute/",
+        "resourcegrid_id": null
+      },
+      "distribution": {
+        "suggested_channels": [
+          "Wix Blog",
+          "Wix Pages",
+          "Groups",
+          "LinkedIn",
+          "Newsletters",
+          "Partner Sites"
+        ],
+        "cta_label": "Explore SkillSmith",
+        "suggested_caption": "Create a draft reusable skill. https://stacklab-beta.vercel.app/skills/",
+        "caption_provenance": "draft_from_description",
+        "preferred_format": "standalone_link",
+        "promotional_assets": [
+          {
+            "url": "https://stacklab-beta.vercel.app/assets/promotional/stacklab-skillsmith-thumbnail.webp",
+            "role": "thumbnail",
+            "width": 1600,
+            "height": 900,
+            "provenance": "source_registry",
+            "source_registry": "https://github.com/JFeimster/stacklab/blob/main/data/promotional-assets.registry.v1.json",
+            "delivery_verified": false
+          }
+        ],
+        "commercial_cta_url": null
+      },
+      "embed": {
+        "mode": "conditional",
+        "url": "https://stacklab-beta.vercel.app/skills/?embed=1&theme=capital-stack",
+        "html": "<div style=\"width:100%;max-width:940px\">\n<iframe src=\"https://stacklab-beta.vercel.app/skills/?embed=1&amp;theme=capital-stack\" title=\"StackLab SkillSmith\" width=\"100%\" height=\"1200\" loading=\"lazy\" style=\"display:block;max-width:100%;border:0;\" referrerpolicy=\"strict-origin-when-cross-origin\"></iframe>\n<p><a href=\"https://stacklab-beta.vercel.app/skills/\">Open SkillSmith in StackLab</a></p>\n</div>",
+        "html_provenance": "reconstructed_from_source_generator",
+        "width": "100%",
+        "max_width_px": 940,
+        "height_px": 1200,
+        "standalone_fallback": "https://stacklab-beta.vercel.app/skills/",
+        "host_verified": false,
+        "last_verified": null,
+        "notion_compatibility": "Unverified",
+        "limitations": "Browser storage and project handoffs may fail in iframe; use standalone.",
+        "source_default_height_px": 1740
+      },
+      "relations": {
+        "applications": [],
+        "templates": [],
+        "digital_products": [],
+        "content_calendar": [
+          "https://app.notion.com/p/4374bc1bd63c81018180f046e31212cf",
+          "https://app.notion.com/p/41d4bc1bd63c802384e4c2156e608a2c"
+        ]
+      },
+      "notion_status": "Needs Review",
+      "export_review_status": "needs_review",
+      "provenance": {
+        "notion_read_date": "2026-12-27",
+        "legacy_record": false,
+        "live_browser_tested": false
+      }
+    },
+    {
+      "id": "notion-4434bc1bd63c816a8acff0f0347d821d",
+      "notion_url": "https://app.notion.com/p/4434bc1bd63c816a8acff0f0347d821d",
+      "name": "Permission Guard",
+      "platform": "StackLab",
+      "source_tool_id": "permission-guard",
+      "resource_kind": "interactive_tool",
+      "categories": [
+        "Assessment",
+        "Widget / Embed"
+      ],
+      "description": "Map permissions, review gates and stop conditions.",
+      "standalone_url": "https://stacklab-beta.vercel.app/permissions/",
+      "source": {
+        "repository_url": "https://github.com/JFeimster/stacklab",
+        "registry_url": "https://github.com/JFeimster/stacklab/blob/main/data/distribution.registry.v1.json",
+        "embed_generator_url": "https://stacklab-beta.vercel.app/embeds/",
+        "publisher_url": "https://stacklab-beta.vercel.app/distribute/",
+        "resourcegrid_id": null
+      },
+      "distribution": {
+        "suggested_channels": [
+          "Wix Blog",
+          "Wix Pages",
+          "Groups",
+          "LinkedIn",
+          "Newsletters",
+          "Partner Sites"
+        ],
+        "cta_label": "Explore Permission Guard",
+        "suggested_caption": "Map permissions, review gates and stop conditions. https://stacklab-beta.vercel.app/permissions/",
+        "caption_provenance": "draft_from_description",
+        "preferred_format": "standalone_link",
+        "promotional_assets": [
+          {
+            "url": "https://stacklab-beta.vercel.app/assets/promotional/stacklab-permission-guard-thumbnail.webp",
+            "role": "thumbnail",
+            "width": 1600,
+            "height": 900,
+            "provenance": "source_registry",
+            "source_registry": "https://github.com/JFeimster/stacklab/blob/main/data/promotional-assets.registry.v1.json",
+            "delivery_verified": false
+          }
+        ],
+        "commercial_cta_url": null
+      },
+      "embed": {
+        "mode": "conditional",
+        "url": "https://stacklab-beta.vercel.app/permissions/?embed=1&theme=capital-stack",
+        "html": "<div style=\"width:100%;max-width:940px\">\n<iframe src=\"https://stacklab-beta.vercel.app/permissions/?embed=1&amp;theme=capital-stack\" title=\"StackLab Permission Guard\" width=\"100%\" height=\"1200\" loading=\"lazy\" style=\"display:block;max-width:100%;border:0;\" referrerpolicy=\"strict-origin-when-cross-origin\"></iframe>\n<p><a href=\"https://stacklab-beta.vercel.app/permissions/\">Open Permission Guard in StackLab</a></p>\n</div>",
+        "html_provenance": "reconstructed_from_source_generator",
+        "width": "100%",
+        "max_width_px": 940,
+        "height_px": 1200,
+        "standalone_fallback": "https://stacklab-beta.vercel.app/permissions/",
+        "host_verified": false,
+        "last_verified": null,
+        "notion_compatibility": "Unverified",
+        "limitations": "Browser storage and project handoffs may fail in iframe; use standalone.",
+        "source_default_height_px": 1250
+      },
+      "relations": {
+        "applications": [],
+        "templates": [],
+        "digital_products": [],
+        "content_calendar": [
+          "https://app.notion.com/p/4374bc1bd63c81018180f046e31212cf",
+          "https://app.notion.com/p/39e4bc1bd63c805ca06ef76a89a10104"
+        ]
+      },
+      "notion_status": "Needs Review",
+      "export_review_status": "needs_review",
+      "provenance": {
+        "notion_read_date": "2026-12-27",
+        "legacy_record": false,
+        "live_browser_tested": false
+      }
+    },
+    {
+      "id": "notion-4434bc1bd63c814d88c9dd2f84deca86",
+      "notion_url": "https://app.notion.com/p/4434bc1bd63c814d88c9dd2f84deca86",
+      "name": "Plugin Blueprint",
+      "platform": "StackLab",
+      "source_tool_id": "plugin-blueprint",
+      "resource_kind": "interactive_tool",
+      "categories": [
+        "Interactive Workspace",
+        "Widget / Embed"
+      ],
+      "description": "Plan a plugin package, map capabilities and permissions, and export scaffolding.",
+      "standalone_url": "https://stacklab-beta.vercel.app/plugins/",
+      "source": {
+        "repository_url": "https://github.com/JFeimster/stacklab",
+        "registry_url": "https://github.com/JFeimster/stacklab/blob/main/data/distribution.registry.v1.json",
+        "embed_generator_url": "https://stacklab-beta.vercel.app/embeds/",
+        "publisher_url": "https://stacklab-beta.vercel.app/distribute/",
+        "resourcegrid_id": null
+      },
+      "distribution": {
+        "suggested_channels": [
+          "Wix Blog",
+          "Wix Pages",
+          "Groups",
+          "LinkedIn",
+          "Newsletters",
+          "Partner Sites"
+        ],
+        "cta_label": "Explore Plugin Blueprint",
+        "suggested_caption": "Plan a plugin package, map capabilities and permissions, and export scaffolding. https://stacklab-beta.vercel.app/plugins/",
+        "caption_provenance": "draft_from_description",
+        "preferred_format": "standalone_link",
+        "promotional_assets": [
+          {
+            "url": "https://stacklab-beta.vercel.app/assets/promotional/stacklab-plugin-blueprint-thumbnail.webp",
+            "role": "thumbnail",
+            "width": 1600,
+            "height": 900,
+            "provenance": "source_registry",
+            "source_registry": "https://github.com/JFeimster/stacklab/blob/main/data/promotional-assets.registry.v1.json",
+            "delivery_verified": false
+          }
+        ],
+        "commercial_cta_url": null
+      },
+      "embed": {
+        "mode": "conditional",
+        "url": "https://stacklab-beta.vercel.app/plugins/?embed=1&theme=capital-stack",
+        "html": "<div style=\"width:100%;max-width:940px\">\n<iframe src=\"https://stacklab-beta.vercel.app/plugins/?embed=1&amp;theme=capital-stack\" title=\"StackLab Plugin Blueprint\" width=\"100%\" height=\"1200\" loading=\"lazy\" style=\"display:block;max-width:100%;border:0;\" referrerpolicy=\"strict-origin-when-cross-origin\"></iframe>\n<p><a href=\"https://stacklab-beta.vercel.app/plugins/\">Open Plugin Blueprint in StackLab</a></p>\n</div>",
+        "html_provenance": "reconstructed_from_source_generator",
+        "width": "100%",
+        "max_width_px": 940,
+        "height_px": 1200,
+        "standalone_fallback": "https://stacklab-beta.vercel.app/plugins/",
+        "host_verified": false,
+        "last_verified": null,
+        "notion_compatibility": "Unverified",
+        "limitations": "Browser storage and project handoffs may fail in iframe; use standalone.",
+        "source_default_height_px": 2450
+      },
+      "relations": {
+        "applications": [],
+        "templates": [],
+        "digital_products": [
+          "https://app.notion.com/p/4434bc1bd63c813cadfaf9e3fa1b0512"
+        ],
+        "content_calendar": [
+          "https://app.notion.com/p/4374bc1bd63c81018180f046e31212cf",
+          "https://app.notion.com/p/4374bc1bd63c81d4afa2ea8d32470fc3"
+        ]
+      },
+      "notion_status": "Needs Review",
+      "export_review_status": "needs_review",
+      "provenance": {
+        "notion_read_date": "2026-12-27",
+        "legacy_record": false,
+        "live_browser_tested": false
+      }
+    },
+    {
+      "id": "notion-4434bc1bd63c816ab133d21e6838265e",
+      "notion_url": "https://app.notion.com/p/4434bc1bd63c816ab133d21e6838265e",
+      "name": "MCP Workshop",
+      "platform": "StackLab",
+      "source_tool_id": "mcp-workshop",
+      "resource_kind": "interactive_tool",
+      "categories": [
+        "Interactive Workspace",
+        "Widget / Embed"
+      ],
+      "description": "Design MCP tool contracts and test synthetic inputs.",
+      "standalone_url": "https://stacklab-beta.vercel.app/mcp/",
+      "source": {
+        "repository_url": "https://github.com/JFeimster/stacklab",
+        "registry_url": "https://github.com/JFeimster/stacklab/blob/main/data/distribution.registry.v1.json",
+        "embed_generator_url": "https://stacklab-beta.vercel.app/embeds/",
+        "publisher_url": "https://stacklab-beta.vercel.app/distribute/",
+        "resourcegrid_id": null
+      },
+      "distribution": {
+        "suggested_channels": [
+          "Wix Blog",
+          "Wix Pages",
+          "Groups",
+          "LinkedIn",
+          "Newsletters",
+          "Partner Sites"
+        ],
+        "cta_label": "Explore MCP Workshop",
+        "suggested_caption": "Design MCP tool contracts and test synthetic inputs. https://stacklab-beta.vercel.app/mcp/",
+        "caption_provenance": "draft_from_description",
+        "preferred_format": "standalone_link",
+        "promotional_assets": [
+          {
+            "url": "https://stacklab-beta.vercel.app/assets/promotional/stacklab-mcp-workshop-thumbnail.webp",
+            "role": "thumbnail",
+            "width": 1600,
+            "height": 900,
+            "provenance": "source_registry",
+            "source_registry": "https://github.com/JFeimster/stacklab/blob/main/data/promotional-assets.registry.v1.json",
+            "delivery_verified": false
+          }
+        ],
+        "commercial_cta_url": null
+      },
+      "embed": {
+        "mode": "conditional",
+        "url": "https://stacklab-beta.vercel.app/mcp/?embed=1&theme=capital-stack",
+        "html": "<div style=\"width:100%;max-width:940px\">\n<iframe src=\"https://stacklab-beta.vercel.app/mcp/?embed=1&amp;theme=capital-stack\" title=\"StackLab MCP Workshop\" width=\"100%\" height=\"1200\" loading=\"lazy\" style=\"display:block;max-width:100%;border:0;\" referrerpolicy=\"strict-origin-when-cross-origin\"></iframe>\n<p><a href=\"https://stacklab-beta.vercel.app/mcp/\">Open MCP Workshop in StackLab</a></p>\n</div>",
+        "html_provenance": "reconstructed_from_source_generator",
+        "width": "100%",
+        "max_width_px": 940,
+        "height_px": 1200,
+        "standalone_fallback": "https://stacklab-beta.vercel.app/mcp/",
+        "host_verified": false,
+        "last_verified": null,
+        "notion_compatibility": "Unverified",
+        "limitations": "Browser storage and project handoffs may fail in iframe; use standalone.",
+        "source_default_height_px": 1800
+      },
+      "relations": {
+        "applications": [],
+        "templates": [],
+        "digital_products": [],
+        "content_calendar": [
+          "https://app.notion.com/p/4374bc1bd63c81018180f046e31212cf"
+        ]
+      },
+      "notion_status": "Needs Review",
+      "export_review_status": "needs_review",
+      "provenance": {
+        "notion_read_date": "2026-12-27",
+        "legacy_record": false,
+        "live_browser_tested": false
+      }
+    },
+    {
+      "id": "notion-4434bc1bd63c812d9b39f6d195ff92dd",
+      "notion_url": "https://app.notion.com/p/4434bc1bd63c812d9b39f6d195ff92dd",
+      "name": "Stack Playground",
+      "platform": "StackLab",
+      "source_tool_id": "stack-playground",
+      "resource_kind": "interactive_tool",
+      "categories": [
+        "Interactive Workspace"
+      ],
+      "description": "Diagram AI components and relationships.",
+      "standalone_url": "https://stacklab-beta.vercel.app/playground/",
+      "source": {
+        "repository_url": "https://github.com/JFeimster/stacklab",
+        "registry_url": "https://github.com/JFeimster/stacklab/blob/main/data/distribution.registry.v1.json",
+        "embed_generator_url": "https://stacklab-beta.vercel.app/embeds/",
+        "publisher_url": "https://stacklab-beta.vercel.app/distribute/",
+        "resourcegrid_id": null
+      },
+      "distribution": {
+        "suggested_channels": [
+          "Wix Blog",
+          "Wix Pages",
+          "Groups",
+          "LinkedIn",
+          "Newsletters",
+          "Partner Sites"
+        ],
+        "cta_label": "Explore Stack Playground",
+        "suggested_caption": "Diagram AI components and relationships. https://stacklab-beta.vercel.app/playground/",
+        "caption_provenance": "draft_from_description",
+        "preferred_format": "standalone_link",
+        "promotional_assets": [
+          {
+            "url": "https://stacklab-beta.vercel.app/assets/promotional/stacklab-stack-playground-thumbnail.webp",
+            "role": "thumbnail",
+            "width": 1600,
+            "height": 900,
+            "provenance": "source_registry",
+            "source_registry": "https://github.com/JFeimster/stacklab/blob/main/data/promotional-assets.registry.v1.json",
+            "delivery_verified": false
+          }
+        ],
+        "commercial_cta_url": null
+      },
+      "embed": {
+        "mode": "link_only",
+        "url": null,
+        "html": null,
+        "html_provenance": null,
+        "width": null,
+        "max_width_px": null,
+        "height_px": null,
+        "standalone_fallback": "https://stacklab-beta.vercel.app/playground/",
+        "host_verified": false,
+        "last_verified": null,
+        "notion_compatibility": "Unsupported",
+        "limitations": "No approved iframe configuration supplied.",
+        "source_default_height_px": null
+      },
+      "relations": {
+        "applications": [],
+        "templates": [],
+        "digital_products": [],
+        "content_calendar": [
+          "https://app.notion.com/p/4374bc1bd63c81018180f046e31212cf"
+        ]
+      },
+      "notion_status": "Link Only",
+      "export_review_status": "link_reference",
+      "provenance": {
+        "notion_read_date": "2026-12-27",
+        "legacy_record": false,
+        "live_browser_tested": false
+      }
+    },
+    {
+      "id": "notion-4434bc1bd63c81239f99ffd62910f193",
+      "notion_url": "https://app.notion.com/p/4434bc1bd63c81239f99ffd62910f193",
+      "name": "Build or Buy",
+      "platform": "StackLab",
+      "source_tool_id": "build-or-buy",
+      "resource_kind": "interactive_tool",
+      "categories": [
+        "Advisor",
+        "Widget / Embed"
+      ],
+      "description": "Compare adopting, building, configuring or combining AI tools.",
+      "standalone_url": "https://stacklab-beta.vercel.app/build-vs-buy/",
+      "source": {
+        "repository_url": "https://github.com/JFeimster/stacklab",
+        "registry_url": "https://github.com/JFeimster/stacklab/blob/main/data/distribution.registry.v1.json",
+        "embed_generator_url": "https://stacklab-beta.vercel.app/embeds/",
+        "publisher_url": "https://stacklab-beta.vercel.app/distribute/",
+        "resourcegrid_id": null
+      },
+      "distribution": {
+        "suggested_channels": [
+          "Wix Blog",
+          "Wix Pages",
+          "Groups",
+          "LinkedIn",
+          "Newsletters",
+          "Partner Sites"
+        ],
+        "cta_label": "Explore Build or Buy",
+        "suggested_caption": "Compare adopting, building, configuring or combining AI tools. https://stacklab-beta.vercel.app/build-vs-buy/",
+        "caption_provenance": "draft_from_description",
+        "preferred_format": "standalone_link",
+        "promotional_assets": [
+          {
+            "url": "https://stacklab-beta.vercel.app/assets/promotional/stacklab-build-or-buy-thumbnail.webp",
+            "role": "thumbnail",
+            "width": 1600,
+            "height": 900,
+            "provenance": "source_registry",
+            "source_registry": "https://github.com/JFeimster/stacklab/blob/main/data/promotional-assets.registry.v1.json",
+            "delivery_verified": false
+          }
+        ],
+        "commercial_cta_url": null
+      },
+      "embed": {
+        "mode": "candidate",
+        "url": "https://stacklab-beta.vercel.app/build-vs-buy/?embed=1&theme=capital-stack",
+        "html": "<div style=\"width:100%;max-width:940px\">\n<iframe src=\"https://stacklab-beta.vercel.app/build-vs-buy/?embed=1&amp;theme=capital-stack\" title=\"StackLab Build or Buy\" width=\"100%\" height=\"1200\" loading=\"lazy\" style=\"display:block;max-width:100%;border:0;\" referrerpolicy=\"strict-origin-when-cross-origin\"></iframe>\n<p><a href=\"https://stacklab-beta.vercel.app/build-vs-buy/\">Open Build or Buy in StackLab</a></p>\n</div>",
+        "html_provenance": "reconstructed_from_source_generator",
+        "width": "100%",
+        "max_width_px": 940,
+        "height_px": 1200,
+        "standalone_fallback": "https://stacklab-beta.vercel.app/build-vs-buy/",
+        "host_verified": false,
+        "last_verified": null,
+        "notion_compatibility": "Unverified",
+        "limitations": "Host framing, mobile layout, clipboard and downloads require testing.",
+        "source_default_height_px": 3100
+      },
+      "relations": {
+        "applications": [],
+        "templates": [],
+        "digital_products": [],
+        "content_calendar": [
+          "https://app.notion.com/p/4374bc1bd63c81018180f046e31212cf",
+          "https://app.notion.com/p/4374bc1bd63c81d4afa2ea8d32470fc3"
+        ]
+      },
+      "notion_status": "Needs Review",
+      "export_review_status": "needs_review",
+      "provenance": {
+        "notion_read_date": "2026-12-27",
+        "legacy_record": false,
+        "live_browser_tested": false
+      }
+    },
+    {
+      "id": "notion-4434bc1bd63c81bab15becfb048bb973",
+      "notion_url": "https://app.notion.com/p/4434bc1bd63c81bab15becfb048bb973",
+      "name": "Stack Challenge",
+      "platform": "StackLab",
+      "source_tool_id": "stack-challenge",
+      "resource_kind": "interactive_tool",
+      "categories": [
+        "Assessment",
+        "Widget / Embed"
+      ],
+      "description": "Practice architecture decisions with a scored assessment.",
+      "standalone_url": "https://stacklab-beta.vercel.app/challenge/",
+      "source": {
+        "repository_url": "https://github.com/JFeimster/stacklab",
+        "registry_url": "https://github.com/JFeimster/stacklab/blob/main/data/distribution.registry.v1.json",
+        "embed_generator_url": "https://stacklab-beta.vercel.app/embeds/",
+        "publisher_url": "https://stacklab-beta.vercel.app/distribute/",
+        "resourcegrid_id": null
+      },
+      "distribution": {
+        "suggested_channels": [
+          "Wix Blog",
+          "Wix Pages",
+          "Groups",
+          "LinkedIn",
+          "Newsletters",
+          "Partner Sites"
+        ],
+        "cta_label": "Explore Stack Challenge",
+        "suggested_caption": "Practice architecture decisions with a scored assessment. https://stacklab-beta.vercel.app/challenge/",
+        "caption_provenance": "draft_from_description",
+        "preferred_format": "standalone_link",
+        "promotional_assets": [
+          {
+            "url": "https://stacklab-beta.vercel.app/assets/promotional/stacklab-stack-challenge-thumbnail.webp",
+            "role": "thumbnail",
+            "width": 1600,
+            "height": 900,
+            "provenance": "source_registry",
+            "source_registry": "https://github.com/JFeimster/stacklab/blob/main/data/promotional-assets.registry.v1.json",
+            "delivery_verified": false
+          }
+        ],
+        "commercial_cta_url": null
+      },
+      "embed": {
+        "mode": "candidate",
+        "url": "https://stacklab-beta.vercel.app/challenge/?embed=1&theme=capital-stack",
+        "html": "<div style=\"width:100%;max-width:940px\">\n<iframe src=\"https://stacklab-beta.vercel.app/challenge/?embed=1&amp;theme=capital-stack\" title=\"StackLab Stack Challenge\" width=\"100%\" height=\"1200\" loading=\"lazy\" style=\"display:block;max-width:100%;border:0;\" referrerpolicy=\"strict-origin-when-cross-origin\"></iframe>\n<p><a href=\"https://stacklab-beta.vercel.app/challenge/\">Open Stack Challenge in StackLab</a></p>\n</div>",
+        "html_provenance": "reconstructed_from_source_generator",
+        "width": "100%",
+        "max_width_px": 940,
+        "height_px": 1200,
+        "standalone_fallback": "https://stacklab-beta.vercel.app/challenge/",
+        "host_verified": false,
+        "last_verified": null,
+        "notion_compatibility": "Unverified",
+        "limitations": "Host framing, mobile layout, clipboard and downloads require testing.",
+        "source_default_height_px": 1300
+      },
+      "relations": {
+        "applications": [],
+        "templates": [],
+        "digital_products": [],
+        "content_calendar": [
+          "https://app.notion.com/p/4374bc1bd63c81018180f046e31212cf"
+        ]
+      },
+      "notion_status": "Needs Review",
+      "export_review_status": "needs_review",
+      "provenance": {
+        "notion_read_date": "2026-12-27",
+        "legacy_record": false,
+        "live_browser_tested": false
+      }
+    },
+    {
+      "id": "notion-4434bc1bd63c81f2beabecabb529da3c",
+      "notion_url": "https://app.notion.com/p/4434bc1bd63c81f2beabecabb529da3c",
+      "name": "Stack Readiness",
+      "platform": "StackLab",
+      "source_tool_id": "stack-readiness",
+      "resource_kind": "interactive_tool",
+      "categories": [
+        "Assessment",
+        "Widget / Embed"
+      ],
+      "description": "Assess implementation readiness and prioritize blockers.",
+      "standalone_url": "https://stacklab-beta.vercel.app/readiness/",
+      "source": {
+        "repository_url": "https://github.com/JFeimster/stacklab",
+        "registry_url": "https://github.com/JFeimster/stacklab/blob/main/data/distribution.registry.v1.json",
+        "embed_generator_url": "https://stacklab-beta.vercel.app/embeds/",
+        "publisher_url": "https://stacklab-beta.vercel.app/distribute/",
+        "resourcegrid_id": null
+      },
+      "distribution": {
+        "suggested_channels": [
+          "Wix Blog",
+          "Wix Pages",
+          "Groups",
+          "LinkedIn",
+          "Newsletters",
+          "Partner Sites"
+        ],
+        "cta_label": "Explore Stack Readiness",
+        "suggested_caption": "Assess implementation readiness and prioritize blockers. https://stacklab-beta.vercel.app/readiness/",
+        "caption_provenance": "draft_from_description",
+        "preferred_format": "standalone_link",
+        "promotional_assets": [
+          {
+            "url": "https://stacklab-beta.vercel.app/assets/promotional/stacklab-stack-readiness-thumbnail.webp",
+            "role": "thumbnail",
+            "width": 1600,
+            "height": 900,
+            "provenance": "source_registry",
+            "source_registry": "https://github.com/JFeimster/stacklab/blob/main/data/promotional-assets.registry.v1.json",
+            "delivery_verified": false
+          }
+        ],
+        "commercial_cta_url": null
+      },
+      "embed": {
+        "mode": "candidate",
+        "url": "https://stacklab-beta.vercel.app/readiness/?embed=1&theme=capital-stack",
+        "html": "<div style=\"width:100%;max-width:940px\">\n<iframe src=\"https://stacklab-beta.vercel.app/readiness/?embed=1&amp;theme=capital-stack\" title=\"StackLab Stack Readiness\" width=\"100%\" height=\"1200\" loading=\"lazy\" style=\"display:block;max-width:100%;border:0;\" referrerpolicy=\"strict-origin-when-cross-origin\"></iframe>\n<p><a href=\"https://stacklab-beta.vercel.app/readiness/\">Open Stack Readiness in StackLab</a></p>\n</div>",
+        "html_provenance": "reconstructed_from_source_generator",
+        "width": "100%",
+        "max_width_px": 940,
+        "height_px": 1200,
+        "standalone_fallback": "https://stacklab-beta.vercel.app/readiness/",
+        "host_verified": false,
+        "last_verified": null,
+        "notion_compatibility": "Unverified",
+        "limitations": "Host framing, mobile layout, clipboard and downloads require testing.",
+        "source_default_height_px": 3520
+      },
+      "relations": {
+        "applications": [],
+        "templates": [],
+        "digital_products": [],
+        "content_calendar": [
+          "https://app.notion.com/p/4374bc1bd63c81018180f046e31212cf"
+        ]
+      },
+      "notion_status": "Needs Review",
+      "export_review_status": "needs_review",
+      "provenance": {
+        "notion_read_date": "2026-12-27",
+        "legacy_record": false,
+        "live_browser_tested": false
+      }
+    },
+    {
+      "id": "notion-4434bc1bd63c81b4bb4cdcd9b9a0d412",
+      "notion_url": "https://app.notion.com/p/4434bc1bd63c81b4bb4cdcd9b9a0d412",
+      "name": "Template Library",
+      "platform": "StackLab",
+      "source_tool_id": "template-library",
+      "resource_kind": "interactive_tool",
+      "categories": [
+        "Interactive Workspace",
+        "Widget / Embed"
+      ],
+      "description": "Search practical workflow templates.",
+      "standalone_url": "https://stacklab-beta.vercel.app/templates/",
+      "source": {
+        "repository_url": "https://github.com/JFeimster/stacklab",
+        "registry_url": "https://github.com/JFeimster/stacklab/blob/main/data/distribution.registry.v1.json",
+        "embed_generator_url": "https://stacklab-beta.vercel.app/embeds/",
+        "publisher_url": "https://stacklab-beta.vercel.app/distribute/",
+        "resourcegrid_id": null
+      },
+      "distribution": {
+        "suggested_channels": [
+          "Wix Blog",
+          "Wix Pages",
+          "Groups",
+          "LinkedIn",
+          "Newsletters",
+          "Partner Sites"
+        ],
+        "cta_label": "Explore Template Library",
+        "suggested_caption": "Search practical workflow templates. https://stacklab-beta.vercel.app/templates/",
+        "caption_provenance": "draft_from_description",
+        "preferred_format": "standalone_link",
+        "promotional_assets": [
+          {
+            "url": "https://stacklab-beta.vercel.app/assets/promotional/stacklab-template-library-thumbnail.webp",
+            "role": "thumbnail",
+            "width": 1600,
+            "height": 900,
+            "provenance": "source_registry",
+            "source_registry": "https://github.com/JFeimster/stacklab/blob/main/data/promotional-assets.registry.v1.json",
+            "delivery_verified": false
+          }
+        ],
+        "commercial_cta_url": null
+      },
+      "embed": {
+        "mode": "conditional",
+        "url": "https://stacklab-beta.vercel.app/templates/?embed=1&theme=capital-stack",
+        "html": "<div style=\"width:100%;max-width:940px\">\n<iframe src=\"https://stacklab-beta.vercel.app/templates/?embed=1&amp;theme=capital-stack\" title=\"StackLab Template Library\" width=\"100%\" height=\"1200\" loading=\"lazy\" style=\"display:block;max-width:100%;border:0;\" referrerpolicy=\"strict-origin-when-cross-origin\"></iframe>\n<p><a href=\"https://stacklab-beta.vercel.app/templates/\">Open Template Library in StackLab</a></p>\n</div>",
+        "html_provenance": "reconstructed_from_source_generator",
+        "width": "100%",
+        "max_width_px": 940,
+        "height_px": 1200,
+        "standalone_fallback": "https://stacklab-beta.vercel.app/templates/",
+        "host_verified": false,
+        "last_verified": null,
+        "notion_compatibility": "Unverified",
+        "limitations": "Browser storage and project handoffs may fail in iframe; use standalone.",
+        "source_default_height_px": 3150
+      },
+      "relations": {
+        "applications": [],
+        "templates": [],
+        "digital_products": [],
+        "content_calendar": [
+          "https://app.notion.com/p/4374bc1bd63c81018180f046e31212cf"
+        ]
+      },
+      "notion_status": "Needs Review",
+      "export_review_status": "needs_review",
+      "provenance": {
+        "notion_read_date": "2026-12-27",
+        "legacy_record": false,
+        "live_browser_tested": false
+      }
+    },
+    {
+      "id": "notion-4434bc1bd63c814aa021c39aa63c1456",
+      "notion_url": "https://app.notion.com/p/4434bc1bd63c814aa021c39aa63c1456",
+      "name": "Project Workspace",
+      "platform": "StackLab",
+      "source_tool_id": "project-workspace",
+      "resource_kind": "interactive_tool",
+      "categories": [
+        "Interactive Workspace"
+      ],
+      "description": "Manage browser-local projects and exports.",
+      "standalone_url": "https://stacklab-beta.vercel.app/workspace/",
+      "source": {
+        "repository_url": "https://github.com/JFeimster/stacklab",
+        "registry_url": "https://github.com/JFeimster/stacklab/blob/main/data/distribution.registry.v1.json",
+        "embed_generator_url": "https://stacklab-beta.vercel.app/embeds/",
+        "publisher_url": "https://stacklab-beta.vercel.app/distribute/",
+        "resourcegrid_id": null
+      },
+      "distribution": {
+        "suggested_channels": [
+          "Wix Blog",
+          "Wix Pages",
+          "Groups",
+          "LinkedIn",
+          "Newsletters",
+          "Partner Sites"
+        ],
+        "cta_label": "Explore Project Workspace",
+        "suggested_caption": "Manage browser-local projects and exports. https://stacklab-beta.vercel.app/workspace/",
+        "caption_provenance": "draft_from_description",
+        "preferred_format": "standalone_link",
+        "promotional_assets": [
+          {
+            "url": "https://stacklab-beta.vercel.app/assets/promotional/stacklab-project-workspace-thumbnail.webp",
+            "role": "thumbnail",
+            "width": 1600,
+            "height": 900,
+            "provenance": "source_registry",
+            "source_registry": "https://github.com/JFeimster/stacklab/blob/main/data/promotional-assets.registry.v1.json",
+            "delivery_verified": false
+          }
+        ],
+        "commercial_cta_url": null
+      },
+      "embed": {
+        "mode": "link_only",
+        "url": null,
+        "html": null,
+        "html_provenance": null,
+        "width": null,
+        "max_width_px": null,
+        "height_px": null,
+        "standalone_fallback": "https://stacklab-beta.vercel.app/workspace/",
+        "host_verified": false,
+        "last_verified": null,
+        "notion_compatibility": "Unsupported",
+        "limitations": "No approved iframe configuration supplied.",
+        "source_default_height_px": null
+      },
+      "relations": {
+        "applications": [],
+        "templates": [],
+        "digital_products": [],
+        "content_calendar": [
+          "https://app.notion.com/p/4374bc1bd63c81018180f046e31212cf"
+        ]
+      },
+      "notion_status": "Link Only",
+      "export_review_status": "link_reference",
+      "provenance": {
+        "notion_read_date": "2026-12-27",
+        "legacy_record": false,
+        "live_browser_tested": false
+      }
+    },
+    {
+      "id": "notion-4434bc1bd63c81439e0ff0b901adbd99",
+      "notion_url": "https://app.notion.com/p/4434bc1bd63c81439e0ff0b901adbd99",
+      "name": "Cash Gap & Scenario Planner",
+      "platform": "AI Funding Prep Lab",
+      "source_tool_id": "cash-gap",
+      "resource_kind": "interactive_tool",
+      "categories": [
+        "Calculator",
+        "Widget / Embed"
+      ],
+      "description": "Model monthly cash balances, downside scenarios and potential reserve shortfalls.",
+      "standalone_url": "https://ai-funding-prep-lab.vercel.app/cash-gap/",
+      "source": {
+        "repository_url": "https://github.com/JFeimster/ai-funding-prep-lab",
+        "registry_url": "https://github.com/JFeimster/ai-funding-prep-lab/blob/main/assets/js/publisher-registry.json",
+        "embed_generator_url": "https://ai-funding-prep-lab.vercel.app/embeds/",
+        "publisher_url": "https://ai-funding-prep-lab.vercel.app/publisher/",
+        "resourcegrid_id": null
+      },
+      "distribution": {
+        "suggested_channels": [
+          "Wix Blog",
+          "Wix Pages",
+          "Groups",
+          "LinkedIn",
+          "Newsletters",
+          "Partner Sites",
+          "Funding Lead Generation"
+        ],
+        "cta_label": "Explore Cash Gap & Scenario Planner",
+        "suggested_caption": "Model monthly cash balances, downside scenarios and potential reserve shortfalls. https://ai-funding-prep-lab.vercel.app/cash-gap/",
+        "caption_provenance": "draft_from_description",
+        "preferred_format": "standalone_link",
+        "promotional_assets": [
+          {
+            "url": "https://ai-funding-prep-lab.vercel.app/assets/promotional/01-funding-prep-lab-cash-gap-16x9.webp",
+            "role": "landscape_thumbnail",
+            "provenance": "source_registry_or_repository"
+          }
+        ],
+        "commercial_cta_url": "https://tally.so/r/mDEJB5"
+      },
+      "embed": {
+        "mode": "candidate",
+        "url": "https://ai-funding-prep-lab.vercel.app/cash-gap/?embed=1&utm_source=wix&utm_medium=blog&utm_campaign=funding-preparation&utm_content=cash-gap",
+        "html": "<iframe src=\"https://ai-funding-prep-lab.vercel.app/cash-gap/?embed=1&amp;utm_source=wix&amp;utm_medium=blog&amp;utm_campaign=funding-preparation&amp;utm_content=cash-gap\" title=\"Cash Gap &amp; Scenario Planner\" width=\"100%\" height=\"1100\" loading=\"lazy\" style=\"display:block;border:0;max-width:940px;margin:0 auto\"></iframe>",
+        "html_provenance": "reconstructed_from_source_generator",
+        "width": "100%",
+        "max_width_px": 940,
+        "height_px": 1100,
+        "standalone_fallback": "https://ai-funding-prep-lab.vercel.app/cash-gap/",
+        "host_verified": false,
+        "last_verified": null,
+        "notion_compatibility": "Unverified",
+        "limitations": "Preparation only; no eligibility or approval guarantee. Source README reports desktop WG01 group iframe confirmation 2026-12-24, not specific tool or mobile verification.",
+        "verification_evidence": [
+          {
+            "scope": "platform_level_historical_placement_only",
+            "host": "Wix Groups desktop",
+            "date": "2026-12-24",
+            "url": "https://www.distilledfunding.com/group/ai-agents-automation-lab/discussion/336caa8b-2555-441e-bdf6-9d8b0bb80392",
+            "source": "https://github.com/JFeimster/ai-funding-prep-lab/blob/main/README.md",
+            "commit": "efa60cff3bbb9872eaf44645d1407f33822b123e",
+            "result": "Source README reports desktop rendering visually confirmed; exact per-tool embed, mobile, Wix Blog and clipboard/download behavior unverified. Not independently reproduced."
+          }
+        ]
+      },
+      "relations": {
+        "applications": [],
+        "templates": [
+          "https://app.notion.com/p/4434bc1bd63c814fa3a5fdbb06547f44"
+        ],
+        "digital_products": [
+          "https://app.notion.com/p/4434bc1bd63c81fdadf0f485dea47863"
+        ],
+        "content_calendar": [
+          "https://app.notion.com/p/41d4bc1bd63c80218142de1330c42165"
+        ]
+      },
+      "notion_status": "Needs Review",
+      "export_review_status": "needs_review",
+      "provenance": {
+        "notion_read_date": "2026-12-27",
+        "legacy_record": false,
+        "live_browser_tested": false
+      }
+    },
+    {
+      "id": "notion-4434bc1bd63c8111a83bca0160546e52",
+      "notion_url": "https://app.notion.com/p/4434bc1bd63c8111a83bca0160546e52",
+      "name": "Lender-Ready Document Checklist",
+      "platform": "AI Funding Prep Lab",
+      "source_tool_id": "document-checklist",
+      "resource_kind": "interactive_tool",
+      "categories": [
+        "Interactive Workspace",
+        "Widget / Embed"
+      ],
+      "description": "Build a tailored preparation checklist and record document statuses.",
+      "standalone_url": "https://ai-funding-prep-lab.vercel.app/document-checklist/",
+      "source": {
+        "repository_url": "https://github.com/JFeimster/ai-funding-prep-lab",
+        "registry_url": "https://github.com/JFeimster/ai-funding-prep-lab/blob/main/assets/js/publisher-registry.json",
+        "embed_generator_url": "https://ai-funding-prep-lab.vercel.app/embeds/",
+        "publisher_url": "https://ai-funding-prep-lab.vercel.app/publisher/",
+        "resourcegrid_id": null
+      },
+      "distribution": {
+        "suggested_channels": [
+          "Wix Blog",
+          "Wix Pages",
+          "Groups",
+          "LinkedIn",
+          "Newsletters",
+          "Partner Sites",
+          "Funding Lead Generation"
+        ],
+        "cta_label": "Explore Lender-Ready Document Checklist",
+        "suggested_caption": "Build a tailored preparation checklist and record document statuses. https://ai-funding-prep-lab.vercel.app/document-checklist/",
+        "caption_provenance": "draft_from_description",
+        "preferred_format": "standalone_link",
+        "promotional_assets": [
+          {
+            "url": "https://ai-funding-prep-lab.vercel.app/assets/promotional/02-funding-prep-lab-document-checklist-16x9.webp",
+            "role": "landscape_thumbnail",
+            "provenance": "source_registry_or_repository"
+          }
+        ],
+        "commercial_cta_url": "https://tally.so/r/mDEJB5"
+      },
+      "embed": {
+        "mode": "candidate",
+        "url": "https://ai-funding-prep-lab.vercel.app/document-checklist/?embed=1&utm_source=wix&utm_medium=blog&utm_campaign=funding-preparation&utm_content=document-checklist",
+        "html": "<iframe src=\"https://ai-funding-prep-lab.vercel.app/document-checklist/?embed=1&amp;utm_source=wix&amp;utm_medium=blog&amp;utm_campaign=funding-preparation&amp;utm_content=document-checklist\" title=\"Lender-Ready Document Checklist\" width=\"100%\" height=\"1100\" loading=\"lazy\" style=\"display:block;border:0;max-width:940px;margin:0 auto\"></iframe>",
+        "html_provenance": "reconstructed_from_source_generator",
+        "width": "100%",
+        "max_width_px": 940,
+        "height_px": 1100,
+        "standalone_fallback": "https://ai-funding-prep-lab.vercel.app/document-checklist/",
+        "host_verified": false,
+        "last_verified": null,
+        "notion_compatibility": "Unverified",
+        "limitations": "Preparation only; no eligibility or approval guarantee. Source README reports desktop WG01 group iframe confirmation 2026-12-24, not specific tool or mobile verification.",
+        "verification_evidence": [
+          {
+            "scope": "platform_level_historical_placement_only",
+            "host": "Wix Groups desktop",
+            "date": "2026-12-24",
+            "url": "https://www.distilledfunding.com/group/ai-agents-automation-lab/discussion/336caa8b-2555-441e-bdf6-9d8b0bb80392",
+            "source": "https://github.com/JFeimster/ai-funding-prep-lab/blob/main/README.md",
+            "commit": "efa60cff3bbb9872eaf44645d1407f33822b123e",
+            "result": "Source README reports desktop rendering visually confirmed; exact per-tool embed, mobile, Wix Blog and clipboard/download behavior unverified. Not independently reproduced."
+          }
+        ]
+      },
+      "relations": {
+        "applications": [],
+        "templates": [
+          "https://app.notion.com/p/4434bc1bd63c8128b88bd62f21d175dc"
+        ],
+        "digital_products": [
+          "https://app.notion.com/p/4434bc1bd63c81fdadf0f485dea47863"
+        ],
+        "content_calendar": [
+          "https://app.notion.com/p/41d4bc1bd63c80218142de1330c42165"
+        ]
+      },
+      "notion_status": "Needs Review",
+      "export_review_status": "needs_review",
+      "provenance": {
+        "notion_read_date": "2026-12-27",
+        "legacy_record": false,
+        "live_browser_tested": false
+      }
+    },
+    {
+      "id": "notion-4434bc1bd63c8125a63bd61fd24d4db3",
+      "notion_url": "https://app.notion.com/p/4434bc1bd63c8125a63bd61fd24d4db3",
+      "name": "AI Funding Workflow Builder",
+      "platform": "AI Funding Prep Lab",
+      "source_tool_id": "workflow-builder",
+      "resource_kind": "interactive_tool",
+      "categories": [
+        "Interactive Workspace",
+        "Widget / Embed"
+      ],
+      "description": "Select a task and obtain a tool stack, verification steps and reusable prompt.",
+      "standalone_url": "https://ai-funding-prep-lab.vercel.app/workflow-builder/",
+      "source": {
+        "repository_url": "https://github.com/JFeimster/ai-funding-prep-lab",
+        "registry_url": "https://github.com/JFeimster/ai-funding-prep-lab/blob/main/assets/js/publisher-registry.json",
+        "embed_generator_url": "https://ai-funding-prep-lab.vercel.app/embeds/",
+        "publisher_url": "https://ai-funding-prep-lab.vercel.app/publisher/",
+        "resourcegrid_id": null
+      },
+      "distribution": {
+        "suggested_channels": [
+          "Wix Blog",
+          "Wix Pages",
+          "Groups",
+          "LinkedIn",
+          "Newsletters",
+          "Partner Sites",
+          "Funding Lead Generation"
+        ],
+        "cta_label": "Explore AI Funding Workflow Builder",
+        "suggested_caption": "Select a task and obtain a tool stack, verification steps and reusable prompt. https://ai-funding-prep-lab.vercel.app/workflow-builder/",
+        "caption_provenance": "draft_from_description",
+        "preferred_format": "standalone_link",
+        "promotional_assets": [
+          {
+            "url": "https://ai-funding-prep-lab.vercel.app/assets/promotional/03-funding-prep-lab-workflow-builder-16x9.webp",
+            "role": "landscape_thumbnail",
+            "provenance": "source_registry_or_repository"
+          }
+        ],
+        "commercial_cta_url": "https://tally.so/r/mDEJB5"
+      },
+      "embed": {
+        "mode": "candidate",
+        "url": "https://ai-funding-prep-lab.vercel.app/workflow-builder/?embed=1&utm_source=wix&utm_medium=blog&utm_campaign=funding-preparation&utm_content=workflow-builder",
+        "html": "<iframe src=\"https://ai-funding-prep-lab.vercel.app/workflow-builder/?embed=1&amp;utm_source=wix&amp;utm_medium=blog&amp;utm_campaign=funding-preparation&amp;utm_content=workflow-builder\" title=\"AI Funding Workflow Builder\" width=\"100%\" height=\"1100\" loading=\"lazy\" style=\"display:block;border:0;max-width:940px;margin:0 auto\"></iframe>",
+        "html_provenance": "reconstructed_from_source_generator",
+        "width": "100%",
+        "max_width_px": 940,
+        "height_px": 1100,
+        "standalone_fallback": "https://ai-funding-prep-lab.vercel.app/workflow-builder/",
+        "host_verified": false,
+        "last_verified": null,
+        "notion_compatibility": "Unverified",
+        "limitations": "Preparation only; no eligibility or approval guarantee. Source README reports desktop WG01 group iframe confirmation 2026-12-24, not specific tool or mobile verification.",
+        "verification_evidence": [
+          {
+            "scope": "platform_level_historical_placement_only",
+            "host": "Wix Groups desktop",
+            "date": "2026-12-24",
+            "url": "https://www.distilledfunding.com/group/ai-agents-automation-lab/discussion/336caa8b-2555-441e-bdf6-9d8b0bb80392",
+            "source": "https://github.com/JFeimster/ai-funding-prep-lab/blob/main/README.md",
+            "commit": "efa60cff3bbb9872eaf44645d1407f33822b123e",
+            "result": "Source README reports desktop rendering visually confirmed; exact per-tool embed, mobile, Wix Blog and clipboard/download behavior unverified. Not independently reproduced."
+          }
+        ]
+      },
+      "relations": {
+        "applications": [],
+        "templates": [
+          "https://app.notion.com/p/4434bc1bd63c814fa3a5fdbb06547f44"
+        ],
+        "digital_products": [
+          "https://app.notion.com/p/4434bc1bd63c81fdadf0f485dea47863"
+        ],
+        "content_calendar": [
+          "https://app.notion.com/p/41d4bc1bd63c80218142de1330c42165"
+        ]
+      },
+      "notion_status": "Needs Review",
+      "export_review_status": "needs_review",
+      "provenance": {
+        "notion_read_date": "2026-12-27",
+        "legacy_record": false,
+        "live_browser_tested": false
+      }
+    },
+    {
+      "id": "notion-4434bc1bd63c8146a1b2c2695a739848",
+      "notion_url": "https://app.notion.com/p/4434bc1bd63c8146a1b2c2695a739848",
+      "name": "AI Tool Subscription ROI Calculator",
+      "platform": "AI Funding Prep Lab",
+      "source_tool_id": "tool-roi",
+      "resource_kind": "interactive_tool",
+      "categories": [
+        "Calculator",
+        "Widget / Embed"
+      ],
+      "description": "Estimate subscription economics from measured hours and costs.",
+      "standalone_url": "https://ai-funding-prep-lab.vercel.app/tool-roi/",
+      "source": {
+        "repository_url": "https://github.com/JFeimster/ai-funding-prep-lab",
+        "registry_url": "https://github.com/JFeimster/ai-funding-prep-lab/blob/main/assets/js/publisher-registry.json",
+        "embed_generator_url": "https://ai-funding-prep-lab.vercel.app/embeds/",
+        "publisher_url": "https://ai-funding-prep-lab.vercel.app/publisher/",
+        "resourcegrid_id": null
+      },
+      "distribution": {
+        "suggested_channels": [
+          "Wix Blog",
+          "Wix Pages",
+          "Groups",
+          "LinkedIn",
+          "Newsletters",
+          "Partner Sites",
+          "Funding Lead Generation"
+        ],
+        "cta_label": "Explore AI Tool Subscription ROI Calculator",
+        "suggested_caption": "Estimate subscription economics from measured hours and costs. https://ai-funding-prep-lab.vercel.app/tool-roi/",
+        "caption_provenance": "draft_from_description",
+        "preferred_format": "standalone_link",
+        "promotional_assets": [
+          {
+            "url": "https://ai-funding-prep-lab.vercel.app/assets/promotional/04-funding-prep-lab-tool-roi-16x9.webp",
+            "role": "landscape_thumbnail",
+            "provenance": "source_registry_or_repository"
+          }
+        ],
+        "commercial_cta_url": "https://tally.so/r/mDEJB5"
+      },
+      "embed": {
+        "mode": "candidate",
+        "url": "https://ai-funding-prep-lab.vercel.app/tool-roi/?embed=1&utm_source=wix&utm_medium=blog&utm_campaign=funding-preparation&utm_content=tool-roi",
+        "html": "<iframe src=\"https://ai-funding-prep-lab.vercel.app/tool-roi/?embed=1&amp;utm_source=wix&amp;utm_medium=blog&amp;utm_campaign=funding-preparation&amp;utm_content=tool-roi\" title=\"AI Tool Subscription ROI Calculator\" width=\"100%\" height=\"1100\" loading=\"lazy\" style=\"display:block;border:0;max-width:940px;margin:0 auto\"></iframe>",
+        "html_provenance": "reconstructed_from_source_generator",
+        "width": "100%",
+        "max_width_px": 940,
+        "height_px": 1100,
+        "standalone_fallback": "https://ai-funding-prep-lab.vercel.app/tool-roi/",
+        "host_verified": false,
+        "last_verified": null,
+        "notion_compatibility": "Unverified",
+        "limitations": "Preparation only; no eligibility or approval guarantee. Source README reports desktop WG01 group iframe confirmation 2026-12-24, not specific tool or mobile verification.",
+        "verification_evidence": [
+          {
+            "scope": "platform_level_historical_placement_only",
+            "host": "Wix Groups desktop",
+            "date": "2026-12-24",
+            "url": "https://www.distilledfunding.com/group/ai-agents-automation-lab/discussion/336caa8b-2555-441e-bdf6-9d8b0bb80392",
+            "source": "https://github.com/JFeimster/ai-funding-prep-lab/blob/main/README.md",
+            "commit": "efa60cff3bbb9872eaf44645d1407f33822b123e",
+            "result": "Source README reports desktop rendering visually confirmed; exact per-tool embed, mobile, Wix Blog and clipboard/download behavior unverified. Not independently reproduced."
+          }
+        ]
+      },
+      "relations": {
+        "applications": [],
+        "templates": [
+          "https://app.notion.com/p/4434bc1bd63c814fa3a5fdbb06547f44"
+        ],
+        "digital_products": [
+          "https://app.notion.com/p/4434bc1bd63c81fdadf0f485dea47863"
+        ],
+        "content_calendar": [
+          "https://app.notion.com/p/41d4bc1bd63c80218142de1330c42165"
+        ]
+      },
+      "notion_status": "Needs Review",
+      "export_review_status": "needs_review",
+      "provenance": {
+        "notion_read_date": "2026-12-27",
+        "legacy_record": false,
+        "live_browser_tested": false
+      }
+    },
+    {
+      "id": "notion-4434bc1bd63c814e939ac53ea6fcfadb",
+      "notion_url": "https://app.notion.com/p/4434bc1bd63c814e939ac53ea6fcfadb",
+      "name": "AI Financial Data Safety Checker",
+      "platform": "AI Funding Prep Lab",
+      "source_tool_id": "data-safety",
+      "resource_kind": "interactive_tool",
+      "categories": [
+        "Interactive Workspace",
+        "Widget / Embed"
+      ],
+      "description": "Review authorization, privacy, retention and source-verification controls.",
+      "standalone_url": "https://ai-funding-prep-lab.vercel.app/data-safety/",
+      "source": {
+        "repository_url": "https://github.com/JFeimster/ai-funding-prep-lab",
+        "registry_url": "https://github.com/JFeimster/ai-funding-prep-lab/blob/main/assets/js/publisher-registry.json",
+        "embed_generator_url": "https://ai-funding-prep-lab.vercel.app/embeds/",
+        "publisher_url": "https://ai-funding-prep-lab.vercel.app/publisher/",
+        "resourcegrid_id": null
+      },
+      "distribution": {
+        "suggested_channels": [
+          "Wix Blog",
+          "Wix Pages",
+          "Groups",
+          "LinkedIn",
+          "Newsletters",
+          "Partner Sites",
+          "Funding Lead Generation"
+        ],
+        "cta_label": "Explore AI Financial Data Safety Checker",
+        "suggested_caption": "Review authorization, privacy, retention and source-verification controls. https://ai-funding-prep-lab.vercel.app/data-safety/",
+        "caption_provenance": "draft_from_description",
+        "preferred_format": "standalone_link",
+        "promotional_assets": [
+          {
+            "url": "https://ai-funding-prep-lab.vercel.app/assets/promotional/05-funding-prep-lab-data-safety-16x9.webp",
+            "role": "landscape_thumbnail",
+            "provenance": "source_registry_or_repository"
+          }
+        ],
+        "commercial_cta_url": "https://tally.so/r/mDEJB5"
+      },
+      "embed": {
+        "mode": "candidate",
+        "url": "https://ai-funding-prep-lab.vercel.app/data-safety/?embed=1&utm_source=wix&utm_medium=blog&utm_campaign=funding-preparation&utm_content=data-safety",
+        "html": "<iframe src=\"https://ai-funding-prep-lab.vercel.app/data-safety/?embed=1&amp;utm_source=wix&amp;utm_medium=blog&amp;utm_campaign=funding-preparation&amp;utm_content=data-safety\" title=\"AI Financial Data Safety Checker\" width=\"100%\" height=\"1100\" loading=\"lazy\" style=\"display:block;border:0;max-width:940px;margin:0 auto\"></iframe>",
+        "html_provenance": "reconstructed_from_source_generator",
+        "width": "100%",
+        "max_width_px": 940,
+        "height_px": 1100,
+        "standalone_fallback": "https://ai-funding-prep-lab.vercel.app/data-safety/",
+        "host_verified": false,
+        "last_verified": null,
+        "notion_compatibility": "Unverified",
+        "limitations": "Preparation only; no eligibility or approval guarantee. Source README reports desktop WG01 group iframe confirmation 2026-12-24, not specific tool or mobile verification.",
+        "verification_evidence": [
+          {
+            "scope": "platform_level_historical_placement_only",
+            "host": "Wix Groups desktop",
+            "date": "2026-12-24",
+            "url": "https://www.distilledfunding.com/group/ai-agents-automation-lab/discussion/336caa8b-2555-441e-bdf6-9d8b0bb80392",
+            "source": "https://github.com/JFeimster/ai-funding-prep-lab/blob/main/README.md",
+            "commit": "efa60cff3bbb9872eaf44645d1407f33822b123e",
+            "result": "Source README reports desktop rendering visually confirmed; exact per-tool embed, mobile, Wix Blog and clipboard/download behavior unverified. Not independently reproduced."
+          }
+        ]
+      },
+      "relations": {
+        "applications": [],
+        "templates": [
+          "https://app.notion.com/p/4434bc1bd63c8137928fee46df0518a8"
+        ],
+        "digital_products": [
+          "https://app.notion.com/p/4434bc1bd63c81fdadf0f485dea47863"
+        ],
+        "content_calendar": [
+          "https://app.notion.com/p/41d4bc1bd63c80218142de1330c42165"
+        ]
+      },
+      "notion_status": "Needs Review",
+      "export_review_status": "needs_review",
+      "provenance": {
+        "notion_read_date": "2026-12-27",
+        "legacy_record": false,
+        "live_browser_tested": false
+      }
+    },
+    {
+      "id": "notion-4434bc1bd63c810794c8efbb803c9f90",
+      "notion_url": "https://app.notion.com/p/4434bc1bd63c810794c8efbb803c9f90",
+      "name": "Financing Structure Explorer",
+      "platform": "AI Funding Prep Lab",
+      "source_tool_id": "financing-explorer",
+      "resource_kind": "interactive_tool",
+      "categories": [
+        "Advisor",
+        "Widget / Embed"
+      ],
+      "description": "Explore financing structures and prepare questions about intended capital use.",
+      "standalone_url": "https://ai-funding-prep-lab.vercel.app/financing-explorer/",
+      "source": {
+        "repository_url": "https://github.com/JFeimster/ai-funding-prep-lab",
+        "registry_url": "https://github.com/JFeimster/ai-funding-prep-lab/blob/main/assets/js/publisher-registry.json",
+        "embed_generator_url": "https://ai-funding-prep-lab.vercel.app/embeds/",
+        "publisher_url": "https://ai-funding-prep-lab.vercel.app/publisher/",
+        "resourcegrid_id": null
+      },
+      "distribution": {
+        "suggested_channels": [
+          "Wix Blog",
+          "Wix Pages",
+          "Groups",
+          "LinkedIn",
+          "Newsletters",
+          "Partner Sites",
+          "Funding Lead Generation"
+        ],
+        "cta_label": "Explore Financing Structure Explorer",
+        "suggested_caption": "Explore financing structures and prepare questions about intended capital use. https://ai-funding-prep-lab.vercel.app/financing-explorer/",
+        "caption_provenance": "draft_from_description",
+        "preferred_format": "standalone_link",
+        "promotional_assets": [
+          {
+            "url": "https://ai-funding-prep-lab.vercel.app/assets/promotional/06-funding-prep-lab-financing-explorer-16x9.webp",
+            "role": "landscape_thumbnail",
+            "provenance": "source_registry_or_repository"
+          }
+        ],
+        "commercial_cta_url": "https://tally.so/r/mDEJB5"
+      },
+      "embed": {
+        "mode": "candidate",
+        "url": "https://ai-funding-prep-lab.vercel.app/financing-explorer/?embed=1&utm_source=wix&utm_medium=blog&utm_campaign=funding-preparation&utm_content=financing-explorer",
+        "html": "<iframe src=\"https://ai-funding-prep-lab.vercel.app/financing-explorer/?embed=1&amp;utm_source=wix&amp;utm_medium=blog&amp;utm_campaign=funding-preparation&amp;utm_content=financing-explorer\" title=\"Financing Structure Explorer\" width=\"100%\" height=\"1100\" loading=\"lazy\" style=\"display:block;border:0;max-width:940px;margin:0 auto\"></iframe>",
+        "html_provenance": "reconstructed_from_source_generator",
+        "width": "100%",
+        "max_width_px": 940,
+        "height_px": 1100,
+        "standalone_fallback": "https://ai-funding-prep-lab.vercel.app/financing-explorer/",
+        "host_verified": false,
+        "last_verified": null,
+        "notion_compatibility": "Unverified",
+        "limitations": "Preparation only; no eligibility or approval guarantee. Source README reports desktop WG01 group iframe confirmation 2026-12-24, not specific tool or mobile verification.",
+        "verification_evidence": [
+          {
+            "scope": "platform_level_historical_placement_only",
+            "host": "Wix Groups desktop",
+            "date": "2026-12-24",
+            "url": "https://www.distilledfunding.com/group/ai-agents-automation-lab/discussion/336caa8b-2555-441e-bdf6-9d8b0bb80392",
+            "source": "https://github.com/JFeimster/ai-funding-prep-lab/blob/main/README.md",
+            "commit": "efa60cff3bbb9872eaf44645d1407f33822b123e",
+            "result": "Source README reports desktop rendering visually confirmed; exact per-tool embed, mobile, Wix Blog and clipboard/download behavior unverified. Not independently reproduced."
+          }
+        ]
+      },
+      "relations": {
+        "applications": [],
+        "templates": [
+          "https://app.notion.com/p/4434bc1bd63c814fa3a5fdbb06547f44"
+        ],
+        "digital_products": [
+          "https://app.notion.com/p/4434bc1bd63c81fdadf0f485dea47863"
+        ],
+        "content_calendar": [
+          "https://app.notion.com/p/41d4bc1bd63c80218142de1330c42165"
+        ]
+      },
+      "notion_status": "Needs Review",
+      "export_review_status": "needs_review",
+      "provenance": {
+        "notion_read_date": "2026-12-27",
+        "legacy_record": false,
+        "live_browser_tested": false
+      }
+    },
+    {
+      "id": "notion-4434bc1bd63c81f68ef7d6d461dd305c",
+      "notion_url": "https://app.notion.com/p/4434bc1bd63c81f68ef7d6d461dd305c",
+      "name": "AI Funding Prep Lab",
+      "platform": "AI Funding Prep Lab",
+      "source_tool_id": "",
+      "resource_kind": "resource_collection",
+      "categories": [
+        "Resource Collection"
+      ],
+      "description": "Explore funding preparation tools before applying.",
+      "standalone_url": "https://ai-funding-prep-lab.vercel.app/",
+      "source": {
+        "repository_url": "https://github.com/JFeimster/ai-funding-prep-lab",
+        "registry_url": "https://github.com/JFeimster/ai-funding-prep-lab/blob/main/assets/js/publisher-registry.json",
+        "embed_generator_url": "https://ai-funding-prep-lab.vercel.app/embeds/",
+        "publisher_url": "https://ai-funding-prep-lab.vercel.app/publisher/",
+        "resourcegrid_id": null
+      },
+      "distribution": {
+        "suggested_channels": [
+          "Wix Blog",
+          "Wix Pages",
+          "Groups",
+          "LinkedIn",
+          "Newsletters",
+          "Partner Sites",
+          "Funding Lead Generation"
+        ],
+        "cta_label": "Explore AI Funding Prep Lab",
+        "suggested_caption": "Explore funding preparation tools before applying. https://ai-funding-prep-lab.vercel.app/",
+        "caption_provenance": "draft_from_description",
+        "preferred_format": "standalone_link",
+        "promotional_assets": [],
+        "commercial_cta_url": null
+      },
+      "embed": {
+        "mode": "link_only",
+        "url": null,
+        "html": null,
+        "html_provenance": null,
+        "width": null,
+        "max_width_px": null,
+        "height_px": null,
+        "standalone_fallback": "https://ai-funding-prep-lab.vercel.app/",
+        "host_verified": false,
+        "last_verified": null,
+        "notion_compatibility": "Unsupported",
+        "limitations": "No approved iframe configuration supplied.",
+        "verification_evidence": [
+          {
+            "scope": "platform_level_historical_placement_only",
+            "host": "Wix Groups desktop",
+            "date": "2026-12-24",
+            "url": "https://www.distilledfunding.com/group/ai-agents-automation-lab/discussion/336caa8b-2555-441e-bdf6-9d8b0bb80392",
+            "source": "https://github.com/JFeimster/ai-funding-prep-lab/blob/main/README.md",
+            "commit": "efa60cff3bbb9872eaf44645d1407f33822b123e",
+            "result": "Source README reports desktop rendering visually confirmed; exact per-tool embed, mobile, Wix Blog and clipboard/download behavior unverified. Not independently reproduced."
+          }
+        ]
+      },
+      "relations": {
+        "applications": [],
+        "templates": [],
+        "digital_products": [
+          "https://app.notion.com/p/4434bc1bd63c81fdadf0f485dea47863"
+        ],
+        "content_calendar": [
+          "https://app.notion.com/p/41d4bc1bd63c80218142de1330c42165"
+        ]
+      },
+      "notion_status": "Link Only",
+      "export_review_status": "link_reference",
+      "provenance": {
+        "notion_read_date": "2026-12-27",
+        "legacy_record": false,
+        "live_browser_tested": false
+      }
+    },
+    {
+      "id": "notion-4434bc1bd63c81799e0bf67b2fbb124e",
+      "notion_url": "https://app.notion.com/p/4434bc1bd63c81799e0bf67b2fbb124e",
+      "name": "AI Loan Broker Automation ROI Calculator",
+      "platform": "Distilled Tools Pro",
+      "source_tool_id": "ai-loan-broker-roi",
+      "resource_kind": "interactive_tool",
+      "categories": [
+        "Calculator"
+      ],
+      "description": "Estimate modeled automation economics for a loan brokerage.",
+      "standalone_url": "https://distilled-tools-pro.vercel.app/ai-loan-broker-roi/",
+      "source": {
+        "repository_url": "https://github.com/JFeimster/Distilled-Tools-Pro",
+        "registry_url": null,
+        "embed_generator_url": null,
+        "publisher_url": null,
+        "resourcegrid_id": null
+      },
+      "distribution": {
+        "suggested_channels": [
+          "Wix Blog",
+          "Wix Pages",
+          "Groups",
+          "LinkedIn",
+          "Newsletters",
+          "Partner Sites"
+        ],
+        "cta_label": "Explore AI Loan Broker Automation ROI Calculator",
+        "suggested_caption": "Estimate modeled automation economics for a loan brokerage. https://distilled-tools-pro.vercel.app/ai-loan-broker-roi/",
+        "caption_provenance": "draft_from_description",
+        "preferred_format": "standalone_link",
+        "promotional_assets": [],
+        "commercial_cta_url": null
+      },
+      "embed": {
+        "mode": "link_only",
+        "url": null,
+        "html": null,
+        "html_provenance": null,
+        "width": null,
+        "max_width_px": null,
+        "height_px": null,
+        "standalone_fallback": "https://distilled-tools-pro.vercel.app/ai-loan-broker-roi/",
+        "host_verified": false,
+        "last_verified": null,
+        "notion_compatibility": "Unsupported",
+        "limitations": "Inventory lists ?embed=1; generator and dimensions not established. Link only."
+      },
+      "relations": {
+        "applications": [
+          "https://app.notion.com/p/4334bc1bd63c81b99c74db28f05528c6"
+        ],
+        "templates": [],
+        "digital_products": [],
+        "content_calendar": [
+          "https://app.notion.com/p/41d4bc1bd63c80e2a051c14788e25dea"
+        ]
+      },
+      "notion_status": "Link Only",
+      "export_review_status": "link_reference",
+      "provenance": {
+        "notion_read_date": "2026-12-27",
+        "legacy_record": false,
+        "live_browser_tested": false
+      }
+    },
+    {
+      "id": "notion-36b4bc1bd63c809fb5fbf8c1cc5a9bdb",
+      "notion_url": "https://app.notion.com/p/36b4bc1bd63c809fb5fbf8c1cc5a9bdb",
+      "name": "Get Pre-Qualified (Tally Form Embed)",
+      "platform": "Tally",
+      "source_tool_id": null,
+      "resource_kind": "interactive_tool",
+      "categories": [
+        "Widget / Embed"
+      ],
+      "description": null,
+      "standalone_url": "https://tally.so/r/mDEJB5",
+      "source": {
+        "repository_url": "https://github.com/JFeimster/funding-embed",
+        "registry_url": null,
+        "embed_generator_url": null,
+        "publisher_url": null,
+        "resourcegrid_id": null
+      },
+      "distribution": {
+        "suggested_channels": [
+          "Wix Blog",
+          "Wix Pages",
+          "Groups",
+          "LinkedIn",
+          "Newsletters",
+          "Partner Sites",
+          "Funding Lead Generation"
+        ],
+        "cta_label": "Explore funding options",
+        "suggested_caption": null,
+        "caption_provenance": null,
+        "preferred_format": "standalone_link",
+        "promotional_assets": [],
+        "commercial_cta_url": null
+      },
+      "embed": {
+        "mode": "candidate",
+        "url": "https://tally.so/embed/mDEJB5?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1",
+        "html": "<iframe \n  data-tally-src=\"https://tally.so/embed/mDEJB5?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1\" \n  width=\"100%\" height=\"300\" frameborder=\"0\">\n</iframe>\n<script src=\"https://tally.so/widgets/embed.js\"></script>",
+        "html_provenance": "existing_related_application_code",
+        "width": "100%",
+        "max_width_px": null,
+        "height_px": 300,
+        "standalone_fallback": "https://tally.so/r/mDEJB5",
+        "host_verified": false,
+        "last_verified": null,
+        "notion_compatibility": "Unverified",
+        "limitations": "Exact Tally form identity matched. Original decorated HTML retained in Notion; host compatibility not established."
+      },
+      "relations": {
+        "applications": [
+          "https://app.notion.com/p/3124bc1bd63c80ee8a03cb98792df1f2"
+        ],
+        "templates": [],
+        "digital_products": [],
+        "content_calendar": []
+      },
+      "notion_status": "Ready",
+      "export_review_status": "needs_review",
+      "provenance": {
+        "notion_read_date": "2026-12-27",
+        "legacy_record": true,
+        "live_browser_tested": false
+      }
+    },
+    {
+      "id": "notion-36b4bc1bd63c80d78ec8cd10de54f0ac",
+      "notion_url": "https://app.notion.com/p/36b4bc1bd63c80d78ec8cd10de54f0ac",
+      "name": "Fast-Track Call Booker",
+      "platform": "Other",
+      "source_tool_id": "5",
+      "resource_kind": "interactive_tool",
+      "categories": [
+        "Widget / Embed"
+      ],
+      "description": "Historical PartnerLaunch callback widget; current host behavior unverified.",
+      "standalone_url": null,
+      "source": {
+        "repository_url": "https://github.com/JFeimster/Embed-Widgets",
+        "registry_url": "https://github.com/JFeimster/Embed-Widgets/blob/main/src/data/widgets.ts",
+        "embed_generator_url": null,
+        "publisher_url": null,
+        "resourcegrid_id": null
+      },
+      "distribution": {
+        "suggested_channels": [],
+        "cta_label": "Book a funding consultation",
+        "suggested_caption": null,
+        "caption_provenance": null,
+        "preferred_format": "hold_pending_verification",
+        "promotional_assets": [],
+        "commercial_cta_url": null
+      },
+      "embed": {
+        "mode": "historical_candidate",
+        "url": "https://embed-widgets-kappa.vercel.app?embed=true&id=5&ref=REF_6799",
+        "html": "<!-- PartnerLaunch Widget: Fast-Track Call Booker -->\n<iframe \n  src=\"https://embed-widgets-kappa.vercel.app?embed=true&id=5&ref=REF_6799\"\n  title=\"Fast-Track Call Booker\"\n  style=\"width: 100%; min-height: 600px; border: none; overflow: hidden; background: transparent;\"\n  frameborder=\"0\"\n  scrolling=\"no\"\n></iframe>\n",
+        "html_provenance": "existing_notion_historical_code",
+        "width": "100%",
+        "max_width_px": null,
+        "height_px": 600,
+        "standalone_fallback": null,
+        "host_verified": false,
+        "last_verified": null,
+        "notion_compatibility": "Unverified",
+        "limitations": "Source confirms widget ID 5. Historical referral parameter must be confirmed before reuse; no standalone booking URL or host test.",
+        "height_semantics": "minimum"
+      },
+      "relations": {
+        "applications": [],
+        "templates": [],
+        "digital_products": [],
+        "content_calendar": []
+      },
+      "notion_status": "Needs Review",
+      "export_review_status": "needs_review",
+      "provenance": {
+        "notion_read_date": "2026-12-27",
+        "legacy_record": true,
+        "live_browser_tested": false
+      }
+    },
+    {
+      "id": "notion-36b4bc1bd63c80dfa6dbd4978e57cf32",
+      "notion_url": "https://app.notion.com/p/36b4bc1bd63c80dfa6dbd4978e57cf32",
+      "name": "Fundability Scorecard | The Lender’s Eye Score",
+      "platform": "Other",
+      "source_tool_id": null,
+      "resource_kind": "interactive_tool",
+      "categories": [
+        "Calculator",
+        "Widget / Embed"
+      ],
+      "description": "Historical custom HTML fundability assessment; current funding routing and claims require review.",
+      "standalone_url": null,
+      "source": {
+        "repository_url": null,
+        "registry_url": null,
+        "embed_generator_url": null,
+        "publisher_url": null,
+        "resourcegrid_id": null
+      },
+      "distribution": {
+        "suggested_channels": [],
+        "cta_label": "Explore the fundability assessment",
+        "suggested_caption": null,
+        "caption_provenance": null,
+        "preferred_format": "hold_pending_verification",
+        "promotional_assets": [
+          {
+            "role": "existing_page_artwork",
+            "notion_file_reference": "notion-file-block://37d4bc1b-d63c-80cc-8b51-c3e66e2c3a35/8e8bbfea-884b-47bf-a970-431aaa6c385b?space_id=52309039-4382-4c9b-ad0d-90ce8056b704&name=image.png",
+            "source_page": "https://app.notion.com/p/36b4bc1bd63c80dfa6dbd4978e57cf32",
+            "provenance": "existing_notion_image_block",
+            "public_url": null
+          }
+        ],
+        "commercial_cta_url": null
+      },
+      "embed": {
+        "mode": "historical_custom_html",
+        "url": null,
+        "html": null,
+        "html_provenance": "original_notion_page_body_not_exported",
+        "width": "100%",
+        "max_width_px": null,
+        "height_px": null,
+        "standalone_fallback": null,
+        "host_verified": false,
+        "last_verified": null,
+        "notion_compatibility": "Unverified",
+        "limitations": "Complete original HTML retained in Notion. No confirmed standalone deployment or host height; historical funding-routing logic and claims require editorial/compliance review.",
+        "html_source_url": "https://app.notion.com/p/36b4bc1bd63c80dfa6dbd4978e57cf32"
+      },
+      "relations": {
+        "applications": [],
+        "templates": [],
+        "digital_products": [],
+        "content_calendar": []
+      },
+      "notion_status": "Needs Review",
+      "export_review_status": "needs_review",
+      "provenance": {
+        "notion_read_date": "2026-12-27",
+        "legacy_record": true,
+        "live_browser_tested": false
+      }
+    },
+    {
+      "id": "notion-3754bc1bd63c803a9e00e845c47ecb37",
+      "notion_url": "https://app.notion.com/p/3754bc1bd63c803a9e00e845c47ecb37",
+      "name": "Funding-Widget (Tally Form | Funding For Any Reason)",
+      "platform": "Tally",
+      "source_tool_id": null,
+      "resource_kind": "interactive_tool",
+      "categories": [
+        "Widget / Embed"
+      ],
+      "description": null,
+      "standalone_url": "https://funding-any-reason.vercel.app/",
+      "source": {
+        "repository_url": "https://github.com/JFeimster/Funding-Any-Reason",
+        "registry_url": null,
+        "embed_generator_url": null,
+        "publisher_url": null,
+        "resourcegrid_id": null
+      },
+      "distribution": {
+        "suggested_channels": [
+          "Wix Blog",
+          "Wix Pages",
+          "Groups",
+          "LinkedIn",
+          "Newsletters",
+          "Partner Sites",
+          "Funding Lead Generation"
+        ],
+        "cta_label": "Explore funding for any reason",
+        "suggested_caption": null,
+        "caption_provenance": null,
+        "preferred_format": "standalone_link",
+        "promotional_assets": [],
+        "commercial_cta_url": "https://tally.so/r/w4R2Ad"
+      },
+      "embed": {
+        "mode": "candidate",
+        "url": "https://tally.so/embed/w4R2Ad?alignLeft=1&transparentBackground=1&dynamicHeight=1&formEventsForwarding=1",
+        "html": "<iframe\ndata-tally-src=\"https://tally.so/embed/w4R2Ad?alignLeft=1&transparentBackground=1&dynamicHeight=1&formEventsForwarding=1\"\nloading=\"lazy\"\nwidth=\"100%\"\nheight=\"300\"\nframeborder=\"0\"\nmarginheight=\"0\"\nmarginwidth=\"0\"\ntitle=\"Funding for ANY Reason 💵\"\n></iframe>\n<script>\nvar d=document,w=\"https://tally.so/widgets/embed.js\",v=function(){\"undefined\"!=typeof Tally?Tally.loadEmbeds():d.querySelectorAll(\"iframe[data-tally-src]:not([src])\").forEach((function(e){e.src=e.dataset.tallySrc}))};if(\"undefined\"!=typeof Tally)v();else if(d.querySelector('script[src=\"'+w+'\"]')==null){var s=d.createElement(\"script\");s.src=w,s.onload=v,s.onerror=v,d.body.appendChild(s);}\n</script>",
+        "html_provenance": "existing_notion_property",
+        "width": "100%",
+        "max_width_px": null,
+        "height_px": 300,
+        "standalone_fallback": "https://funding-any-reason.vercel.app/",
+        "host_verified": false,
+        "last_verified": null,
+        "notion_compatibility": "Unverified",
+        "limitations": "Existing Notion metadata; no independent host test or dated evidence. Retain existing page body for historical embed code and artwork."
+      },
+      "relations": {
+        "applications": [
+          "https://app.notion.com/p/3154bc1bd63c8046be0cfdef6b87f9cd"
+        ],
+        "templates": [],
+        "digital_products": [],
+        "content_calendar": []
+      },
+      "notion_status": "Needs Review",
+      "export_review_status": "needs_review",
+      "provenance": {
+        "notion_read_date": "2026-12-27",
+        "legacy_record": true,
+        "live_browser_tested": false
+      }
+    },
+    {
+      "id": "notion-37d4bc1bd63c80cdbaf0ddc79532220f",
+      "notion_url": "https://app.notion.com/p/37d4bc1bd63c80cdbaf0ddc79532220f",
+      "name": "Funding Readiness Scorecard",
+      "platform": null,
+      "source_tool_id": null,
+      "resource_kind": "interactive_tool",
+      "categories": [
+        "Landing Page"
+      ],
+      "description": null,
+      "standalone_url": "https://am-i-fundable.vercel.app/",
+      "source": {
+        "repository_url": null,
+        "registry_url": null,
+        "embed_generator_url": null,
+        "publisher_url": null,
+        "resourcegrid_id": null
+      },
+      "distribution": {
+        "suggested_channels": [],
+        "cta_label": null,
+        "suggested_caption": null,
+        "caption_provenance": null,
+        "preferred_format": "standalone_link",
+        "promotional_assets": [
+          {
+            "role": "existing_page_artwork",
+            "notion_file_reference": "notion-file-block://37d4bc1b-d63c-80ba-9883-fd3c382d8e21/cabc1ad5-baf2-423a-b39a-0084838b75f8?space_id=52309039-4382-4c9b-ad0d-90ce8056b704&name=image.png",
+            "source_page": "https://app.notion.com/p/37d4bc1bd63c80cdbaf0ddc79532220f",
+            "provenance": "existing_notion_image_block",
+            "public_url": null
+          }
+        ],
+        "commercial_cta_url": null
+      },
+      "embed": {
+        "mode": "link_only",
+        "url": null,
+        "html": null,
+        "html_provenance": null,
+        "width": null,
+        "max_width_px": null,
+        "height_px": null,
+        "standalone_fallback": "https://am-i-fundable.vercel.app/",
+        "host_verified": false,
+        "last_verified": null,
+        "notion_compatibility": "Verified",
+        "limitations": "Existing Notion metadata; no independent host test or dated evidence. Retain existing page body for historical embed code and artwork."
+      },
+      "relations": {
+        "applications": [],
+        "templates": [],
+        "digital_products": [],
+        "content_calendar": []
+      },
+      "notion_status": "Ready",
+      "export_review_status": "needs_review",
+      "provenance": {
+        "notion_read_date": "2026-12-27",
+        "legacy_record": true,
+        "live_browser_tested": false
+      }
+    },
+    {
+      "id": "notion-3924bc1bd63c8026bd50de01e182959b",
+      "notion_url": "https://app.notion.com/p/3924bc1bd63c8026bd50de01e182959b",
+      "name": "The 'Equity Defender' Simulator",
+      "platform": "Other",
+      "source_tool_id": null,
+      "resource_kind": "interactive_tool",
+      "categories": [
+        "Widget / Embed"
+      ],
+      "description": "Equity dilution simulator; destination recorded in related application, not independently tested.",
+      "standalone_url": "https://www.distilledfunding.com/equity-defender-simulator",
+      "source": {
+        "repository_url": null,
+        "registry_url": null,
+        "embed_generator_url": null,
+        "publisher_url": null,
+        "resourcegrid_id": null
+      },
+      "distribution": {
+        "suggested_channels": [],
+        "cta_label": "Explore the equity dilution simulator",
+        "suggested_caption": null,
+        "caption_provenance": null,
+        "preferred_format": "hold_pending_verification",
+        "promotional_assets": [],
+        "commercial_cta_url": null
+      },
+      "embed": {
+        "mode": "identity_conflict",
+        "url": null,
+        "html": null,
+        "html_provenance": null,
+        "width": null,
+        "max_width_px": null,
+        "height_px": null,
+        "standalone_fallback": "https://www.distilledfunding.com/equity-defender-simulator",
+        "host_verified": false,
+        "last_verified": null,
+        "notion_compatibility": "Unverified",
+        "limitations": "Original saved HTML is an unrelated Tally mDEJB5 prequalification form; preserved on Notion page but excluded from simulator distribution. No simulator embed verified."
+      },
+      "relations": {
+        "applications": [
+          "https://app.notion.com/p/b22fcea8d02c4ddfa30fdc87d133c46d"
+        ],
+        "templates": [],
+        "digital_products": [],
+        "content_calendar": []
+      },
+      "notion_status": "Needs Review",
+      "export_review_status": "needs_review",
+      "provenance": {
+        "notion_read_date": "2026-12-27",
+        "legacy_record": true,
+        "live_browser_tested": false,
+        "identity_source": "https://app.notion.com/p/b22fcea8d02c4ddfa30fdc87d133c46d"
+      }
+    },
+    {
+      "id": "notion-3924bc1bd63c809494cff708c8e11767",
+      "notion_url": "https://app.notion.com/p/3924bc1bd63c809494cff708c8e11767",
+      "name": "Staged Funding Estimator (Neo-Brutalist)",
+      "platform": "Other",
+      "source_tool_id": null,
+      "resource_kind": "interactive_tool",
+      "categories": [
+        "Widget / Embed"
+      ],
+      "description": null,
+      "standalone_url": "https://estimator-lyart.vercel.app/",
+      "source": {
+        "repository_url": "https://github.com/JFeimster/estimator",
+        "registry_url": null,
+        "embed_generator_url": null,
+        "publisher_url": null,
+        "resourcegrid_id": null
+      },
+      "distribution": {
+        "suggested_channels": [
+          "Wix Blog",
+          "Wix Pages",
+          "Groups",
+          "LinkedIn",
+          "Newsletters",
+          "Partner Sites",
+          "Funding Lead Generation"
+        ],
+        "cta_label": "Estimate staged funding needs",
+        "suggested_caption": null,
+        "caption_provenance": null,
+        "preferred_format": "standalone_link",
+        "promotional_assets": [
+          {
+            "role": "existing_page_artwork",
+            "notion_file_reference": "notion-file-block://3924bc1b-d63c-80f1-a702-de45372cc6a9/38c2f78d-bc80-4230-9e26-a30f8d963a19?space_id=52309039-4382-4c9b-ad0d-90ce8056b704&name=image.png",
+            "source_page": "https://app.notion.com/p/3924bc1bd63c809494cff708c8e11767",
+            "provenance": "existing_notion_image_block",
+            "public_url": null
+          }
+        ],
+        "commercial_cta_url": null
+      },
+      "embed": {
+        "mode": "link_only",
+        "url": null,
+        "html": null,
+        "html_provenance": null,
+        "width": null,
+        "max_width_px": null,
+        "height_px": null,
+        "standalone_fallback": "https://estimator-lyart.vercel.app/",
+        "host_verified": false,
+        "last_verified": null,
+        "notion_compatibility": "Verified",
+        "limitations": "Existing Notion metadata; no independent host test or dated evidence. Retain existing page body for historical embed code and artwork."
+      },
+      "relations": {
+        "applications": [
+          "https://app.notion.com/p/31c4bc1bd63c807dbcb9d8397ac9f541"
+        ],
+        "templates": [],
+        "digital_products": [],
+        "content_calendar": []
+      },
+      "notion_status": "Ready",
+      "export_review_status": "needs_review",
+      "provenance": {
+        "notion_read_date": "2026-12-27",
+        "legacy_record": true,
+        "live_browser_tested": false
+      }
+    },
+    {
+      "id": "notion-3924bc1bd63c80ed8f6fcdd1aa2d52f4",
+      "notion_url": "https://app.notion.com/p/3924bc1bd63c80ed8f6fcdd1aa2d52f4",
+      "name": "Funding Readiness Scorecard Quiz",
+      "platform": null,
+      "source_tool_id": null,
+      "resource_kind": "interactive_tool",
+      "categories": [
+        "Quiz",
+        "Widget / Embed"
+      ],
+      "description": null,
+      "standalone_url": "https://funding-quiz.vercel.app/",
+      "source": {
+        "repository_url": null,
+        "registry_url": null,
+        "embed_generator_url": null,
+        "publisher_url": null,
+        "resourcegrid_id": null
+      },
+      "distribution": {
+        "suggested_channels": [],
+        "cta_label": null,
+        "suggested_caption": null,
+        "caption_provenance": null,
+        "preferred_format": "standalone_link",
+        "promotional_assets": [
+          {
+            "role": "existing_page_artwork",
+            "notion_file_reference": "notion-file-block://3924bc1b-d63c-8038-bb3c-d683dbec41df/bc6306ff-afb2-44a0-a99c-ee05f69167dd?space_id=52309039-4382-4c9b-ad0d-90ce8056b704&name=image.png",
+            "source_page": "https://app.notion.com/p/3924bc1bd63c80ed8f6fcdd1aa2d52f4",
+            "provenance": "existing_notion_image_block",
+            "public_url": null
+          }
+        ],
+        "commercial_cta_url": null
+      },
+      "embed": {
+        "mode": "link_only",
+        "url": null,
+        "html": null,
+        "html_provenance": null,
+        "width": null,
+        "max_width_px": null,
+        "height_px": null,
+        "standalone_fallback": "https://funding-quiz.vercel.app/",
+        "host_verified": false,
+        "last_verified": null,
+        "notion_compatibility": "Verified",
+        "limitations": "Existing Notion metadata; no independent host test or dated evidence. Retain existing page body for historical embed code and artwork."
+      },
+      "relations": {
+        "applications": [],
+        "templates": [],
+        "digital_products": [],
+        "content_calendar": []
+      },
+      "notion_status": "Ready",
+      "export_review_status": "needs_review",
+      "provenance": {
+        "notion_read_date": "2026-12-27",
+        "legacy_record": true,
+        "live_browser_tested": false
+      }
+    },
+    {
+      "id": "notion-3fe4bc1bd63c800399fffd477027c5d4",
+      "notion_url": "https://app.notion.com/p/3fe4bc1bd63c800399fffd477027c5d4",
+      "name": "Amazon Payout Unlocker",
+      "platform": "Other",
+      "source_tool_id": null,
+      "resource_kind": "interactive_tool",
+      "categories": [
+        "Landing Page",
+        "Calculator"
+      ],
+      "description": null,
+      "standalone_url": "https://amazon-payout-unlocker.vercel.app/",
+      "source": {
+        "repository_url": "https://github.com/JFeimster/amazon-payout-unlocker",
+        "registry_url": null,
+        "embed_generator_url": null,
+        "publisher_url": null,
+        "resourcegrid_id": null
+      },
+      "distribution": {
+        "suggested_channels": [
+          "Wix Blog",
+          "Wix Pages",
+          "Groups",
+          "LinkedIn",
+          "Newsletters",
+          "Partner Sites",
+          "Funding Lead Generation"
+        ],
+        "cta_label": "Explore Amazon payout cash-flow options",
+        "suggested_caption": null,
+        "caption_provenance": null,
+        "preferred_format": "standalone_link",
+        "promotional_assets": [],
+        "commercial_cta_url": null
+      },
+      "embed": {
+        "mode": "link_only",
+        "url": null,
+        "html": null,
+        "html_provenance": null,
+        "width": null,
+        "max_width_px": null,
+        "height_px": null,
+        "standalone_fallback": "https://amazon-payout-unlocker.vercel.app/",
+        "host_verified": false,
+        "last_verified": null,
+        "notion_compatibility": "Unverified",
+        "limitations": "Existing Notion metadata; no independent host test or dated evidence. Retain existing page body for historical embed code and artwork."
+      },
+      "relations": {
+        "applications": [
+          "https://app.notion.com/p/3164bc1bd63c8045aa41fb65597ef004"
+        ],
+        "templates": [],
+        "digital_products": [],
+        "content_calendar": []
+      },
+      "notion_status": "Needs Review",
+      "export_review_status": "link_reference",
+      "provenance": {
+        "notion_read_date": "2026-12-27",
+        "legacy_record": true,
+        "live_browser_tested": false
+      }
+    },
+    {
+      "id": "notion-4084bc1bd63c80178d8bee5f7fa0e928",
+      "notion_url": "https://app.notion.com/p/4084bc1bd63c80178d8bee5f7fa0e928",
+      "name": "Holiday Inventory Cash-Gap Calculator",
+      "platform": "Other",
+      "source_tool_id": null,
+      "resource_kind": "interactive_tool",
+      "categories": [
+        "Calculator",
+        "Widget / Embed"
+      ],
+      "description": null,
+      "standalone_url": "https://holiday-inventory-cash-gap-calculat.vercel.app/",
+      "source": {
+        "repository_url": "https://github.com/JFeimster/holiday-inventory-cash-gap-calculator",
+        "registry_url": null,
+        "embed_generator_url": null,
+        "publisher_url": null,
+        "resourcegrid_id": null
+      },
+      "distribution": {
+        "suggested_channels": [
+          "Wix Blog",
+          "Wix Pages",
+          "Groups",
+          "LinkedIn",
+          "Newsletters",
+          "Partner Sites",
+          "Funding Lead Generation"
+        ],
+        "cta_label": "Model your holiday inventory cash gap",
+        "suggested_caption": null,
+        "caption_provenance": null,
+        "preferred_format": "standalone_link",
+        "promotional_assets": [
+          {
+            "role": "existing_page_artwork",
+            "notion_file_reference": "notion-file-block://4094bc1b-d63c-803c-96be-edd416d450af/99e70076-2750-4693-970a-8161dd0a0733?space_id=52309039-4382-4c9b-ad0d-90ce8056b704&name=holiday-inventory-cash-gap-calculator-hero-1920x1080.png",
+            "source_page": "https://app.notion.com/p/4084bc1bd63c80178d8bee5f7fa0e928",
+            "provenance": "existing_notion_image_block",
+            "public_url": null
+          }
+        ],
+        "commercial_cta_url": null
+      },
+      "embed": {
+        "mode": "link_only",
+        "url": null,
+        "html": null,
+        "html_provenance": null,
+        "width": null,
+        "max_width_px": null,
+        "height_px": null,
+        "standalone_fallback": "https://holiday-inventory-cash-gap-calculat.vercel.app/",
+        "host_verified": false,
+        "last_verified": null,
+        "notion_compatibility": "Unverified",
+        "limitations": "Existing Notion metadata; no independent host test or dated evidence. Retain existing page body for historical embed code and artwork."
+      },
+      "relations": {
+        "applications": [],
+        "templates": [],
+        "digital_products": [],
+        "content_calendar": []
+      },
+      "notion_status": "Needs Review",
+      "export_review_status": "link_reference",
+      "provenance": {
+        "notion_read_date": "2026-12-27",
+        "legacy_record": true,
+        "live_browser_tested": false
+      }
+    }
+  ],
+  "supersedes": "1.0.0",
+  "revision_notes": [
+    "Four existing Notion records reconciled; two application relationships added.",
+    "All 14 StackLab thumbnails matched to source registry; existing legacy artwork references preserved. No new binary uploads.",
+    "Historical desktop evidence scoped to WG01, not individual tools.",
+    "Two missing standalone destinations retained; Equity Defender source destination documented but not live verified.",
+    "Original Lender’s Eye code remains in Notion, not duplicated into this export."
+  ]
+}
