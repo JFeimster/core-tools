@@ -56,3 +56,26 @@ The Distilled Funding Tools schema document still calls the aggregate a canonica
 ## Evidence baseline
 
 See package handoff `SOURCE-EVIDENCE.md` for pinned source revisions and limitations. Refresh only affected evidence for future work. This map is not a deployment audit, live integration test or permission grant.
+
+## EAM Interactive Tool Library — v1.1 Storage
+
+G.4A stored the v1.1 portable distribution snapshot on GitHub main.
+
+- Current stored snapshot: [eam-interactive-tool-library.v1.1.json](../registries/eam-interactive-tool-library.v1.1.json)
+- Previous snapshot: [eam-interactive-tool-library.v1.0.json](../registries/eam-interactive-tool-library.v1.0.json)
+- Verified v1.1 Git blob: `02825c122073a93f5a84186479768078a318d9d5`
+- Artifact type: portable distribution snapshot, not a replacement canonical registry.
+
+### Source ownership
+
+- Notion distribution inventory remains authoritative for interactive resource distribution records.
+- Notion application inventory remains authoritative for application inventory records.
+- Individual application repositories retain ownership of implementation, supported routes, embed contracts and promotional asset manifests.
+- ResourceGrid retains cross-system resource indexing responsibility.
+- Core-Tools stores portable snapshots and project coordination references without replacing upstream ownership.
+
+Retrieve the latest stored snapshot from GitHub and reconcile against live authoritative sources before publication or commercial use. Standalone URLs and linked artwork remain the default distribution method. Embed compatibility requires destination-specific verification.
+
+GitHub storage does not establish runtime integration, host verification, commercial readiness or synchronization to Google Drive, ChatGPT knowledge or a local checkout.
+
+G.4A/G.4B own snapshot storage and resource corrections. Batch H owns commercial resource productization. Batch K.3 is limited to documentation and knowledge alignment.

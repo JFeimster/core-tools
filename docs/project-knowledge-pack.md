@@ -46,3 +46,26 @@ Full repository snapshots, generated `public/tools.json`, generated public index
 At the beginning of a substantive task resolve the canonical owner, read current instructions and exact contracts, and reconcile existing records. Preserve working infrastructure. Update documentation when architecture, route, schema, build, access or cross-project ownership materially changes. Do not regenerate every document after a minor edit. The legacy `project:registries` command rewrites registries and is not a knowledge-refresh command.
 
 Use the adopted directive for authorized execution; drafting/research is read-only externally. Consolidate authorized changes; do not create a deployment for knowledge preparation alone. Keep G.4 and Batch H separately scoped. The existing Drive [knowledge guide](https://docs.google.com/document/d/1Z5ppr2SL2Fy3McupWAn4YE_N9un6JdIBNntEuySeZoA/edit) should point to this pack instead of prescribing bulk uploads. Verify target ChatGPT attachment inventory manually where unsupported; retain other useful user-authored instructions and files.
+
+## EAM Interactive Tool Library — v1.1 Storage
+
+G.4A stored the v1.1 portable distribution snapshot on GitHub main.
+
+- Current stored snapshot: [eam-interactive-tool-library.v1.1.json](../registries/eam-interactive-tool-library.v1.1.json)
+- Previous snapshot: [eam-interactive-tool-library.v1.0.json](../registries/eam-interactive-tool-library.v1.0.json)
+- Verified v1.1 Git blob: `02825c122073a93f5a84186479768078a318d9d5`
+- Artifact type: portable distribution snapshot, not a replacement canonical registry.
+
+### Source ownership
+
+- Notion distribution inventory remains authoritative for interactive resource distribution records.
+- Notion application inventory remains authoritative for application inventory records.
+- Individual application repositories retain ownership of implementation, supported routes, embed contracts and promotional asset manifests.
+- ResourceGrid retains cross-system resource indexing responsibility.
+- Core-Tools stores portable snapshots and project coordination references without replacing upstream ownership.
+
+Retrieve the latest stored snapshot from GitHub and reconcile against live authoritative sources before publication or commercial use. Standalone URLs and linked artwork remain the default distribution method. Embed compatibility requires destination-specific verification.
+
+GitHub storage does not establish runtime integration, host verification, commercial readiness or synchronization to Google Drive, ChatGPT knowledge or a local checkout.
+
+G.4A/G.4B own snapshot storage and resource corrections. Batch H owns commercial resource productization. Batch K.3 is limited to documentation and knowledge alignment.
