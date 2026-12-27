@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "name": "EAM Interactive Tool Library",
   "generated_date": "2026-12-27",
   "project": "EAM Core-Tools | ToolForge OS & Digital Products",
@@ -34,11 +34,13 @@
   },
   "summary": {
     "records": 41,
-    "standalone_urls": 38,
-    "embed_urls": 24,
-    "html_snippets": 23,
+    "standalone_urls": 39,
+    "embed_urls": 25,
+    "html_snippets": 25,
     "host_verified_in_export": 0,
-    "unresolved_destinations": 3
+    "unresolved_destinations": 2,
+    "records_with_artwork": 29,
+    "records_with_application_relations": 6
   },
   "resources": [
     {
@@ -727,7 +729,10 @@
           {
             "url": "https://stacklab-beta.vercel.app/assets/promotional/stacklab-advisor-thumbnail.webp",
             "role": "landscape_thumbnail",
-            "provenance": "source_registry_or_repository"
+            "provenance": "source_registry_or_repository",
+            "width": 1600,
+            "height": 900,
+            "source_registry": "https://github.com/JFeimster/stacklab/blob/main/data/promotional-assets.registry.v1.json"
           }
         ],
         "commercial_cta_url": null
@@ -800,7 +805,10 @@
           {
             "url": "https://stacklab-beta.vercel.app/assets/promotional/stacklab-explorer-thumbnail.webp",
             "role": "landscape_thumbnail",
-            "provenance": "source_registry_or_repository"
+            "provenance": "source_registry_or_repository",
+            "width": 1600,
+            "height": 900,
+            "source_registry": "https://github.com/JFeimster/stacklab/blob/main/data/promotional-assets.registry.v1.json"
           }
         ],
         "commercial_cta_url": null
@@ -869,7 +877,17 @@
         "suggested_caption": "Estimate recovered time, capacity value and payback. https://stacklab-beta.vercel.app/roi/",
         "caption_provenance": "draft_from_description",
         "preferred_format": "standalone_link",
-        "promotional_assets": [],
+        "promotional_assets": [
+          {
+            "url": "https://stacklab-beta.vercel.app/assets/promotional/stacklab-roi-thumbnail.webp",
+            "role": "thumbnail",
+            "width": 1600,
+            "height": 900,
+            "provenance": "source_registry",
+            "source_registry": "https://github.com/JFeimster/stacklab/blob/main/data/promotional-assets.registry.v1.json",
+            "delivery_verified": false
+          }
+        ],
         "commercial_cta_url": null
       },
       "embed": {
@@ -936,7 +954,17 @@
         "suggested_caption": "Design business workflows and approval gates. https://stacklab-beta.vercel.app/workflows/",
         "caption_provenance": "draft_from_description",
         "preferred_format": "standalone_link",
-        "promotional_assets": [],
+        "promotional_assets": [
+          {
+            "url": "https://stacklab-beta.vercel.app/assets/promotional/stacklab-workflow-forge-thumbnail.webp",
+            "role": "thumbnail",
+            "width": 1600,
+            "height": 900,
+            "provenance": "source_registry",
+            "source_registry": "https://github.com/JFeimster/stacklab/blob/main/data/promotional-assets.registry.v1.json",
+            "delivery_verified": false
+          }
+        ],
         "commercial_cta_url": null
       },
       "embed": {
@@ -1003,7 +1031,17 @@
         "suggested_caption": "Create a draft reusable skill. https://stacklab-beta.vercel.app/skills/",
         "caption_provenance": "draft_from_description",
         "preferred_format": "standalone_link",
-        "promotional_assets": [],
+        "promotional_assets": [
+          {
+            "url": "https://stacklab-beta.vercel.app/assets/promotional/stacklab-skillsmith-thumbnail.webp",
+            "role": "thumbnail",
+            "width": 1600,
+            "height": 900,
+            "provenance": "source_registry",
+            "source_registry": "https://github.com/JFeimster/stacklab/blob/main/data/promotional-assets.registry.v1.json",
+            "delivery_verified": false
+          }
+        ],
         "commercial_cta_url": null
       },
       "embed": {
@@ -1071,7 +1109,17 @@
         "suggested_caption": "Map permissions, review gates and stop conditions. https://stacklab-beta.vercel.app/permissions/",
         "caption_provenance": "draft_from_description",
         "preferred_format": "standalone_link",
-        "promotional_assets": [],
+        "promotional_assets": [
+          {
+            "url": "https://stacklab-beta.vercel.app/assets/promotional/stacklab-permission-guard-thumbnail.webp",
+            "role": "thumbnail",
+            "width": 1600,
+            "height": 900,
+            "provenance": "source_registry",
+            "source_registry": "https://github.com/JFeimster/stacklab/blob/main/data/promotional-assets.registry.v1.json",
+            "delivery_verified": false
+          }
+        ],
         "commercial_cta_url": null
       },
       "embed": {
@@ -1139,7 +1187,17 @@
         "suggested_caption": "Plan a plugin package, map capabilities and permissions, and export scaffolding. https://stacklab-beta.vercel.app/plugins/",
         "caption_provenance": "draft_from_description",
         "preferred_format": "standalone_link",
-        "promotional_assets": [],
+        "promotional_assets": [
+          {
+            "url": "https://stacklab-beta.vercel.app/assets/promotional/stacklab-plugin-blueprint-thumbnail.webp",
+            "role": "thumbnail",
+            "width": 1600,
+            "height": 900,
+            "provenance": "source_registry",
+            "source_registry": "https://github.com/JFeimster/stacklab/blob/main/data/promotional-assets.registry.v1.json",
+            "delivery_verified": false
+          }
+        ],
         "commercial_cta_url": null
       },
       "embed": {
@@ -1209,7 +1267,17 @@
         "suggested_caption": "Design MCP tool contracts and test synthetic inputs. https://stacklab-beta.vercel.app/mcp/",
         "caption_provenance": "draft_from_description",
         "preferred_format": "standalone_link",
-        "promotional_assets": [],
+        "promotional_assets": [
+          {
+            "url": "https://stacklab-beta.vercel.app/assets/promotional/stacklab-mcp-workshop-thumbnail.webp",
+            "role": "thumbnail",
+            "width": 1600,
+            "height": 900,
+            "provenance": "source_registry",
+            "source_registry": "https://github.com/JFeimster/stacklab/blob/main/data/promotional-assets.registry.v1.json",
+            "delivery_verified": false
+          }
+        ],
         "commercial_cta_url": null
       },
       "embed": {
@@ -1275,7 +1343,17 @@
         "suggested_caption": "Diagram AI components and relationships. https://stacklab-beta.vercel.app/playground/",
         "caption_provenance": "draft_from_description",
         "preferred_format": "standalone_link",
-        "promotional_assets": [],
+        "promotional_assets": [
+          {
+            "url": "https://stacklab-beta.vercel.app/assets/promotional/stacklab-stack-playground-thumbnail.webp",
+            "role": "thumbnail",
+            "width": 1600,
+            "height": 900,
+            "provenance": "source_registry",
+            "source_registry": "https://github.com/JFeimster/stacklab/blob/main/data/promotional-assets.registry.v1.json",
+            "delivery_verified": false
+          }
+        ],
         "commercial_cta_url": null
       },
       "embed": {
@@ -1342,7 +1420,17 @@
         "suggested_caption": "Compare adopting, building, configuring or combining AI tools. https://stacklab-beta.vercel.app/build-vs-buy/",
         "caption_provenance": "draft_from_description",
         "preferred_format": "standalone_link",
-        "promotional_assets": [],
+        "promotional_assets": [
+          {
+            "url": "https://stacklab-beta.vercel.app/assets/promotional/stacklab-build-or-buy-thumbnail.webp",
+            "role": "thumbnail",
+            "width": 1600,
+            "height": 900,
+            "provenance": "source_registry",
+            "source_registry": "https://github.com/JFeimster/stacklab/blob/main/data/promotional-assets.registry.v1.json",
+            "delivery_verified": false
+          }
+        ],
         "commercial_cta_url": null
       },
       "embed": {
@@ -1410,7 +1498,17 @@
         "suggested_caption": "Practice architecture decisions with a scored assessment. https://stacklab-beta.vercel.app/challenge/",
         "caption_provenance": "draft_from_description",
         "preferred_format": "standalone_link",
-        "promotional_assets": [],
+        "promotional_assets": [
+          {
+            "url": "https://stacklab-beta.vercel.app/assets/promotional/stacklab-stack-challenge-thumbnail.webp",
+            "role": "thumbnail",
+            "width": 1600,
+            "height": 900,
+            "provenance": "source_registry",
+            "source_registry": "https://github.com/JFeimster/stacklab/blob/main/data/promotional-assets.registry.v1.json",
+            "delivery_verified": false
+          }
+        ],
         "commercial_cta_url": null
       },
       "embed": {
@@ -1477,7 +1575,17 @@
         "suggested_caption": "Assess implementation readiness and prioritize blockers. https://stacklab-beta.vercel.app/readiness/",
         "caption_provenance": "draft_from_description",
         "preferred_format": "standalone_link",
-        "promotional_assets": [],
+        "promotional_assets": [
+          {
+            "url": "https://stacklab-beta.vercel.app/assets/promotional/stacklab-stack-readiness-thumbnail.webp",
+            "role": "thumbnail",
+            "width": 1600,
+            "height": 900,
+            "provenance": "source_registry",
+            "source_registry": "https://github.com/JFeimster/stacklab/blob/main/data/promotional-assets.registry.v1.json",
+            "delivery_verified": false
+          }
+        ],
         "commercial_cta_url": null
       },
       "embed": {
@@ -1544,7 +1652,17 @@
         "suggested_caption": "Search practical workflow templates. https://stacklab-beta.vercel.app/templates/",
         "caption_provenance": "draft_from_description",
         "preferred_format": "standalone_link",
-        "promotional_assets": [],
+        "promotional_assets": [
+          {
+            "url": "https://stacklab-beta.vercel.app/assets/promotional/stacklab-template-library-thumbnail.webp",
+            "role": "thumbnail",
+            "width": 1600,
+            "height": 900,
+            "provenance": "source_registry",
+            "source_registry": "https://github.com/JFeimster/stacklab/blob/main/data/promotional-assets.registry.v1.json",
+            "delivery_verified": false
+          }
+        ],
         "commercial_cta_url": null
       },
       "embed": {
@@ -1610,7 +1728,17 @@
         "suggested_caption": "Manage browser-local projects and exports. https://stacklab-beta.vercel.app/workspace/",
         "caption_provenance": "draft_from_description",
         "preferred_format": "standalone_link",
-        "promotional_assets": [],
+        "promotional_assets": [
+          {
+            "url": "https://stacklab-beta.vercel.app/assets/promotional/stacklab-project-workspace-thumbnail.webp",
+            "role": "thumbnail",
+            "width": 1600,
+            "height": 900,
+            "provenance": "source_registry",
+            "source_registry": "https://github.com/JFeimster/stacklab/blob/main/data/promotional-assets.registry.v1.json",
+            "delivery_verified": false
+          }
+        ],
         "commercial_cta_url": null
       },
       "embed": {
@@ -1699,7 +1827,18 @@
         "host_verified": false,
         "last_verified": null,
         "notion_compatibility": "Unverified",
-        "limitations": "Preparation only; no eligibility or approval guarantee. Source README reports desktop WG01 group iframe confirmation 2026-12-24, not specific tool or mobile verification."
+        "limitations": "Preparation only; no eligibility or approval guarantee. Source README reports desktop WG01 group iframe confirmation 2026-12-24, not specific tool or mobile verification.",
+        "verification_evidence": [
+          {
+            "scope": "platform_level_historical_placement_only",
+            "host": "Wix Groups desktop",
+            "date": "2026-12-24",
+            "url": "https://www.distilledfunding.com/group/ai-agents-automation-lab/discussion/336caa8b-2555-441e-bdf6-9d8b0bb80392",
+            "source": "https://github.com/JFeimster/ai-funding-prep-lab/blob/main/README.md",
+            "commit": "efa60cff3bbb9872eaf44645d1407f33822b123e",
+            "result": "Source README reports desktop rendering visually confirmed; exact per-tool embed, mobile, Wix Blog and clipboard/download behavior unverified. Not independently reproduced."
+          }
+        ]
       },
       "relations": {
         "applications": [],
@@ -1776,7 +1915,18 @@
         "host_verified": false,
         "last_verified": null,
         "notion_compatibility": "Unverified",
-        "limitations": "Preparation only; no eligibility or approval guarantee. Source README reports desktop WG01 group iframe confirmation 2026-12-24, not specific tool or mobile verification."
+        "limitations": "Preparation only; no eligibility or approval guarantee. Source README reports desktop WG01 group iframe confirmation 2026-12-24, not specific tool or mobile verification.",
+        "verification_evidence": [
+          {
+            "scope": "platform_level_historical_placement_only",
+            "host": "Wix Groups desktop",
+            "date": "2026-12-24",
+            "url": "https://www.distilledfunding.com/group/ai-agents-automation-lab/discussion/336caa8b-2555-441e-bdf6-9d8b0bb80392",
+            "source": "https://github.com/JFeimster/ai-funding-prep-lab/blob/main/README.md",
+            "commit": "efa60cff3bbb9872eaf44645d1407f33822b123e",
+            "result": "Source README reports desktop rendering visually confirmed; exact per-tool embed, mobile, Wix Blog and clipboard/download behavior unverified. Not independently reproduced."
+          }
+        ]
       },
       "relations": {
         "applications": [],
@@ -1853,7 +2003,18 @@
         "host_verified": false,
         "last_verified": null,
         "notion_compatibility": "Unverified",
-        "limitations": "Preparation only; no eligibility or approval guarantee. Source README reports desktop WG01 group iframe confirmation 2026-12-24, not specific tool or mobile verification."
+        "limitations": "Preparation only; no eligibility or approval guarantee. Source README reports desktop WG01 group iframe confirmation 2026-12-24, not specific tool or mobile verification.",
+        "verification_evidence": [
+          {
+            "scope": "platform_level_historical_placement_only",
+            "host": "Wix Groups desktop",
+            "date": "2026-12-24",
+            "url": "https://www.distilledfunding.com/group/ai-agents-automation-lab/discussion/336caa8b-2555-441e-bdf6-9d8b0bb80392",
+            "source": "https://github.com/JFeimster/ai-funding-prep-lab/blob/main/README.md",
+            "commit": "efa60cff3bbb9872eaf44645d1407f33822b123e",
+            "result": "Source README reports desktop rendering visually confirmed; exact per-tool embed, mobile, Wix Blog and clipboard/download behavior unverified. Not independently reproduced."
+          }
+        ]
       },
       "relations": {
         "applications": [],
@@ -1930,7 +2091,18 @@
         "host_verified": false,
         "last_verified": null,
         "notion_compatibility": "Unverified",
-        "limitations": "Preparation only; no eligibility or approval guarantee. Source README reports desktop WG01 group iframe confirmation 2026-12-24, not specific tool or mobile verification."
+        "limitations": "Preparation only; no eligibility or approval guarantee. Source README reports desktop WG01 group iframe confirmation 2026-12-24, not specific tool or mobile verification.",
+        "verification_evidence": [
+          {
+            "scope": "platform_level_historical_placement_only",
+            "host": "Wix Groups desktop",
+            "date": "2026-12-24",
+            "url": "https://www.distilledfunding.com/group/ai-agents-automation-lab/discussion/336caa8b-2555-441e-bdf6-9d8b0bb80392",
+            "source": "https://github.com/JFeimster/ai-funding-prep-lab/blob/main/README.md",
+            "commit": "efa60cff3bbb9872eaf44645d1407f33822b123e",
+            "result": "Source README reports desktop rendering visually confirmed; exact per-tool embed, mobile, Wix Blog and clipboard/download behavior unverified. Not independently reproduced."
+          }
+        ]
       },
       "relations": {
         "applications": [],
@@ -2007,7 +2179,18 @@
         "host_verified": false,
         "last_verified": null,
         "notion_compatibility": "Unverified",
-        "limitations": "Preparation only; no eligibility or approval guarantee. Source README reports desktop WG01 group iframe confirmation 2026-12-24, not specific tool or mobile verification."
+        "limitations": "Preparation only; no eligibility or approval guarantee. Source README reports desktop WG01 group iframe confirmation 2026-12-24, not specific tool or mobile verification.",
+        "verification_evidence": [
+          {
+            "scope": "platform_level_historical_placement_only",
+            "host": "Wix Groups desktop",
+            "date": "2026-12-24",
+            "url": "https://www.distilledfunding.com/group/ai-agents-automation-lab/discussion/336caa8b-2555-441e-bdf6-9d8b0bb80392",
+            "source": "https://github.com/JFeimster/ai-funding-prep-lab/blob/main/README.md",
+            "commit": "efa60cff3bbb9872eaf44645d1407f33822b123e",
+            "result": "Source README reports desktop rendering visually confirmed; exact per-tool embed, mobile, Wix Blog and clipboard/download behavior unverified. Not independently reproduced."
+          }
+        ]
       },
       "relations": {
         "applications": [],
@@ -2084,7 +2267,18 @@
         "host_verified": false,
         "last_verified": null,
         "notion_compatibility": "Unverified",
-        "limitations": "Preparation only; no eligibility or approval guarantee. Source README reports desktop WG01 group iframe confirmation 2026-12-24, not specific tool or mobile verification."
+        "limitations": "Preparation only; no eligibility or approval guarantee. Source README reports desktop WG01 group iframe confirmation 2026-12-24, not specific tool or mobile verification.",
+        "verification_evidence": [
+          {
+            "scope": "platform_level_historical_placement_only",
+            "host": "Wix Groups desktop",
+            "date": "2026-12-24",
+            "url": "https://www.distilledfunding.com/group/ai-agents-automation-lab/discussion/336caa8b-2555-441e-bdf6-9d8b0bb80392",
+            "source": "https://github.com/JFeimster/ai-funding-prep-lab/blob/main/README.md",
+            "commit": "efa60cff3bbb9872eaf44645d1407f33822b123e",
+            "result": "Source README reports desktop rendering visually confirmed; exact per-tool embed, mobile, Wix Blog and clipboard/download behavior unverified. Not independently reproduced."
+          }
+        ]
       },
       "relations": {
         "applications": [],
@@ -2154,7 +2348,18 @@
         "host_verified": false,
         "last_verified": null,
         "notion_compatibility": "Unsupported",
-        "limitations": "No approved iframe configuration supplied."
+        "limitations": "No approved iframe configuration supplied.",
+        "verification_evidence": [
+          {
+            "scope": "platform_level_historical_placement_only",
+            "host": "Wix Groups desktop",
+            "date": "2026-12-24",
+            "url": "https://www.distilledfunding.com/group/ai-agents-automation-lab/discussion/336caa8b-2555-441e-bdf6-9d8b0bb80392",
+            "source": "https://github.com/JFeimster/ai-funding-prep-lab/blob/main/README.md",
+            "commit": "efa60cff3bbb9872eaf44645d1407f33822b123e",
+            "result": "Source README reports desktop rendering visually confirmed; exact per-tool embed, mobile, Wix Blog and clipboard/download behavior unverified. Not independently reproduced."
+          }
+        ]
       },
       "relations": {
         "applications": [],
@@ -2254,7 +2459,7 @@
       "description": null,
       "standalone_url": "https://tally.so/r/mDEJB5",
       "source": {
-        "repository_url": null,
+        "repository_url": "https://github.com/JFeimster/funding-embed",
         "registry_url": null,
         "embed_generator_url": null,
         "publisher_url": null,
@@ -2280,8 +2485,8 @@
       "embed": {
         "mode": "candidate",
         "url": "https://tally.so/embed/mDEJB5?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1",
-        "html": null,
-        "html_provenance": null,
+        "html": "<iframe \n  data-tally-src=\"https://tally.so/embed/mDEJB5?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1\" \n  width=\"100%\" height=\"300\" frameborder=\"0\">\n</iframe>\n<script src=\"https://tally.so/widgets/embed.js\"></script>",
+        "html_provenance": "existing_related_application_code",
         "width": "100%",
         "max_width_px": null,
         "height_px": 300,
@@ -2289,10 +2494,12 @@
         "host_verified": false,
         "last_verified": null,
         "notion_compatibility": "Unverified",
-        "limitations": "Existing Notion metadata; no independent host test or dated evidence. Retain existing page body for historical embed code and artwork. Existing custom HTML is in Notion page body, not exported as a validated snippet."
+        "limitations": "Exact Tally form identity matched. Original decorated HTML retained in Notion; host compatibility not established."
       },
       "relations": {
-        "applications": [],
+        "applications": [
+          "https://app.notion.com/p/3124bc1bd63c80ee8a03cb98792df1f2"
+        ],
         "templates": [],
         "digital_products": [],
         "content_calendar": []
@@ -2309,41 +2516,44 @@
       "id": "notion-36b4bc1bd63c80d78ec8cd10de54f0ac",
       "notion_url": "https://app.notion.com/p/36b4bc1bd63c80d78ec8cd10de54f0ac",
       "name": "Fast-Track Call Booker",
-      "platform": null,
-      "source_tool_id": null,
+      "platform": "Other",
+      "source_tool_id": "5",
       "resource_kind": "interactive_tool",
-      "categories": [],
-      "description": null,
+      "categories": [
+        "Widget / Embed"
+      ],
+      "description": "Historical PartnerLaunch callback widget; current host behavior unverified.",
       "standalone_url": null,
       "source": {
-        "repository_url": null,
-        "registry_url": null,
+        "repository_url": "https://github.com/JFeimster/Embed-Widgets",
+        "registry_url": "https://github.com/JFeimster/Embed-Widgets/blob/main/src/data/widgets.ts",
         "embed_generator_url": null,
         "publisher_url": null,
         "resourcegrid_id": null
       },
       "distribution": {
         "suggested_channels": [],
-        "cta_label": null,
+        "cta_label": "Book a funding consultation",
         "suggested_caption": null,
         "caption_provenance": null,
-        "preferred_format": "standalone_link",
+        "preferred_format": "hold_pending_verification",
         "promotional_assets": [],
         "commercial_cta_url": null
       },
       "embed": {
-        "mode": "unknown",
-        "url": null,
-        "html": null,
-        "html_provenance": null,
-        "width": null,
+        "mode": "historical_candidate",
+        "url": "https://embed-widgets-kappa.vercel.app?embed=true&id=5&ref=REF_6799",
+        "html": "<!-- PartnerLaunch Widget: Fast-Track Call Booker -->\n<iframe \n  src=\"https://embed-widgets-kappa.vercel.app?embed=true&id=5&ref=REF_6799\"\n  title=\"Fast-Track Call Booker\"\n  style=\"width: 100%; min-height: 600px; border: none; overflow: hidden; background: transparent;\"\n  frameborder=\"0\"\n  scrolling=\"no\"\n></iframe>\n",
+        "html_provenance": "existing_notion_historical_code",
+        "width": "100%",
         "max_width_px": null,
-        "height_px": null,
+        "height_px": 600,
         "standalone_fallback": null,
         "host_verified": false,
         "last_verified": null,
-        "notion_compatibility": null,
-        "limitations": "Existing Notion metadata; no independent host test or dated evidence. Retain existing page body for historical embed code and artwork."
+        "notion_compatibility": "Unverified",
+        "limitations": "Source confirms widget ID 5. Historical referral parameter must be confirmed before reuse; no standalone booking URL or host test.",
+        "height_semantics": "minimum"
       },
       "relations": {
         "applications": [],
@@ -2363,11 +2573,14 @@
       "id": "notion-36b4bc1bd63c80dfa6dbd4978e57cf32",
       "notion_url": "https://app.notion.com/p/36b4bc1bd63c80dfa6dbd4978e57cf32",
       "name": "Fundability Scorecard | The Lender’s Eye Score",
-      "platform": null,
+      "platform": "Other",
       "source_tool_id": null,
       "resource_kind": "interactive_tool",
-      "categories": [],
-      "description": null,
+      "categories": [
+        "Calculator",
+        "Widget / Embed"
+      ],
+      "description": "Historical custom HTML fundability assessment; current funding routing and claims require review.",
       "standalone_url": null,
       "source": {
         "repository_url": null,
@@ -2378,26 +2591,35 @@
       },
       "distribution": {
         "suggested_channels": [],
-        "cta_label": null,
+        "cta_label": "Explore the fundability assessment",
         "suggested_caption": null,
         "caption_provenance": null,
-        "preferred_format": "standalone_link",
-        "promotional_assets": [],
+        "preferred_format": "hold_pending_verification",
+        "promotional_assets": [
+          {
+            "role": "existing_page_artwork",
+            "notion_file_reference": "notion-file-block://37d4bc1b-d63c-80cc-8b51-c3e66e2c3a35/8e8bbfea-884b-47bf-a970-431aaa6c385b?space_id=52309039-4382-4c9b-ad0d-90ce8056b704&name=image.png",
+            "source_page": "https://app.notion.com/p/36b4bc1bd63c80dfa6dbd4978e57cf32",
+            "provenance": "existing_notion_image_block",
+            "public_url": null
+          }
+        ],
         "commercial_cta_url": null
       },
       "embed": {
-        "mode": "unknown",
+        "mode": "historical_custom_html",
         "url": null,
         "html": null,
-        "html_provenance": null,
-        "width": null,
+        "html_provenance": "original_notion_page_body_not_exported",
+        "width": "100%",
         "max_width_px": null,
         "height_px": null,
         "standalone_fallback": null,
         "host_verified": false,
         "last_verified": null,
-        "notion_compatibility": null,
-        "limitations": "Existing Notion metadata; no independent host test or dated evidence. Retain existing page body for historical embed code and artwork."
+        "notion_compatibility": "Unverified",
+        "limitations": "Complete original HTML retained in Notion. No confirmed standalone deployment or host height; historical funding-routing logic and claims require editorial/compliance review.",
+        "html_source_url": "https://app.notion.com/p/36b4bc1bd63c80dfa6dbd4978e57cf32"
       },
       "relations": {
         "applications": [],
@@ -2504,7 +2726,15 @@
         "suggested_caption": null,
         "caption_provenance": null,
         "preferred_format": "standalone_link",
-        "promotional_assets": [],
+        "promotional_assets": [
+          {
+            "role": "existing_page_artwork",
+            "notion_file_reference": "notion-file-block://37d4bc1b-d63c-80ba-9883-fd3c382d8e21/cabc1ad5-baf2-423a-b39a-0084838b75f8?space_id=52309039-4382-4c9b-ad0d-90ce8056b704&name=image.png",
+            "source_page": "https://app.notion.com/p/37d4bc1bd63c80cdbaf0ddc79532220f",
+            "provenance": "existing_notion_image_block",
+            "public_url": null
+          }
+        ],
         "commercial_cta_url": null
       },
       "embed": {
@@ -2538,15 +2768,15 @@
     {
       "id": "notion-3924bc1bd63c8026bd50de01e182959b",
       "notion_url": "https://app.notion.com/p/3924bc1bd63c8026bd50de01e182959b",
-      "name": null,
-      "platform": null,
+      "name": "The 'Equity Defender' Simulator",
+      "platform": "Other",
       "source_tool_id": null,
-      "resource_kind": "unresolved",
+      "resource_kind": "interactive_tool",
       "categories": [
         "Widget / Embed"
       ],
-      "description": null,
-      "standalone_url": null,
+      "description": "Equity dilution simulator; destination recorded in related application, not independently tested.",
+      "standalone_url": "https://www.distilledfunding.com/equity-defender-simulator",
       "source": {
         "repository_url": null,
         "registry_url": null,
@@ -2556,29 +2786,31 @@
       },
       "distribution": {
         "suggested_channels": [],
-        "cta_label": null,
+        "cta_label": "Explore the equity dilution simulator",
         "suggested_caption": null,
         "caption_provenance": null,
-        "preferred_format": "standalone_link",
+        "preferred_format": "hold_pending_verification",
         "promotional_assets": [],
         "commercial_cta_url": null
       },
       "embed": {
-        "mode": "unknown",
+        "mode": "identity_conflict",
         "url": null,
         "html": null,
         "html_provenance": null,
         "width": null,
         "max_width_px": null,
         "height_px": null,
-        "standalone_fallback": null,
+        "standalone_fallback": "https://www.distilledfunding.com/equity-defender-simulator",
         "host_verified": false,
         "last_verified": null,
-        "notion_compatibility": null,
-        "limitations": "Existing Notion metadata; no independent host test or dated evidence. Retain existing page body for historical embed code and artwork."
+        "notion_compatibility": "Unverified",
+        "limitations": "Original saved HTML is an unrelated Tally mDEJB5 prequalification form; preserved on Notion page but excluded from simulator distribution. No simulator embed verified."
       },
       "relations": {
-        "applications": [],
+        "applications": [
+          "https://app.notion.com/p/b22fcea8d02c4ddfa30fdc87d133c46d"
+        ],
         "templates": [],
         "digital_products": [],
         "content_calendar": []
@@ -2588,7 +2820,8 @@
       "provenance": {
         "notion_read_date": "2026-12-27",
         "legacy_record": true,
-        "live_browser_tested": false
+        "live_browser_tested": false,
+        "identity_source": "https://app.notion.com/p/b22fcea8d02c4ddfa30fdc87d133c46d"
       }
     },
     {
@@ -2624,7 +2857,15 @@
         "suggested_caption": null,
         "caption_provenance": null,
         "preferred_format": "standalone_link",
-        "promotional_assets": [],
+        "promotional_assets": [
+          {
+            "role": "existing_page_artwork",
+            "notion_file_reference": "notion-file-block://3924bc1b-d63c-80f1-a702-de45372cc6a9/38c2f78d-bc80-4230-9e26-a30f8d963a19?space_id=52309039-4382-4c9b-ad0d-90ce8056b704&name=image.png",
+            "source_page": "https://app.notion.com/p/3924bc1bd63c809494cff708c8e11767",
+            "provenance": "existing_notion_image_block",
+            "public_url": null
+          }
+        ],
         "commercial_cta_url": null
       },
       "embed": {
@@ -2683,7 +2924,15 @@
         "suggested_caption": null,
         "caption_provenance": null,
         "preferred_format": "standalone_link",
-        "promotional_assets": [],
+        "promotional_assets": [
+          {
+            "role": "existing_page_artwork",
+            "notion_file_reference": "notion-file-block://3924bc1b-d63c-8038-bb3c-d683dbec41df/bc6306ff-afb2-44a0-a99c-ee05f69167dd?space_id=52309039-4382-4c9b-ad0d-90ce8056b704&name=image.png",
+            "source_page": "https://app.notion.com/p/3924bc1bd63c80ed8f6fcdd1aa2d52f4",
+            "provenance": "existing_notion_image_block",
+            "public_url": null
+          }
+        ],
         "commercial_cta_url": null
       },
       "embed": {
@@ -2815,7 +3064,15 @@
         "suggested_caption": null,
         "caption_provenance": null,
         "preferred_format": "standalone_link",
-        "promotional_assets": [],
+        "promotional_assets": [
+          {
+            "role": "existing_page_artwork",
+            "notion_file_reference": "notion-file-block://4094bc1b-d63c-803c-96be-edd416d450af/99e70076-2750-4693-970a-8161dd0a0733?space_id=52309039-4382-4c9b-ad0d-90ce8056b704&name=holiday-inventory-cash-gap-calculator-hero-1920x1080.png",
+            "source_page": "https://app.notion.com/p/4084bc1bd63c80178d8bee5f7fa0e928",
+            "provenance": "existing_notion_image_block",
+            "public_url": null
+          }
+        ],
         "commercial_cta_url": null
       },
       "embed": {
@@ -2846,5 +3103,13 @@
         "live_browser_tested": false
       }
     }
+  ],
+  "supersedes": "1.0.0",
+  "revision_notes": [
+    "Four existing Notion records reconciled; two application relationships added.",
+    "All 14 StackLab thumbnails matched to source registry; existing legacy artwork references preserved. No new binary uploads.",
+    "Historical desktop evidence scoped to WG01, not individual tools.",
+    "Two missing standalone destinations retained; Equity Defender source destination documented but not live verified.",
+    "Original Lender’s Eye code remains in Notion, not duplicated into this export."
   ]
 }
