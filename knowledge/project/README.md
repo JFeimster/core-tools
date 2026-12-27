@@ -1,0 +1,3 @@
+# Project knowledge
+
+The active instructions candidate is [Project-Instructions.md](Project-Instructions.md). Review against the actual ChatGPT project settings before applying. Technical source ownership is documented in [the source map](../../docs/EAM-CROSS-PROJECT-SOURCE-MAP.md). Use the [knowledge pack](../../docs/project-knowledge-pack.md) to select attachments. The adopted Standing Development Directive v1.5 and editable resource-list-project-knowledge guide remain native Google Docs in the existing EAM Drive folder under knowledge/project; do not create competing canonical copies. GitHub owns tracked Markdown; Drive is a selected knowledge mirror. Local Archive and knowledge/handoff are deliberately ignored. Do not use unrestricted bidirectional synchronization.

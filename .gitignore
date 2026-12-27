@@ -19,3 +19,8 @@ coverage/
 .eslintcache
 tsconfig.tsbuildinfo
 public/tools.json
+
+# Local knowledge history and Windows metadata
+/Archive/
+/knowledge/handoff/
+desktop.ini
